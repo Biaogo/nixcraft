@@ -1,6 +1,6 @@
 # nixcraft
 
-用 Nix flake 打包 Craft 系列桌面应用。storytold 的包走 `github:storytold/<包>`；`solidcraft` 来自 [Tangency Labs](https://github.com/tangency-labs/solidcraft)（社区应用）。除 ArtCraft（Tauri + npm）外均为纯 Rust。
+用 Nix flake 打包 Craft 系列桌面应用的**官方 Linux 预编译 Release（`.tar.gz`）**。包含 storytold 官方套件，以及 [Tangency Labs](https://github.com/tangency-labs)（`solidcraft`、`fieldcraft`）、[UCS Labs](https://github.com/UCSLabs)（`mailcraft`）和 [AlienTech](https://github.com/AlienTechSoftware)（`notecraft`）的社区应用。除 ArtCraft（Tauri + WebKitGTK）外均为纯 Rust。
 
 [English](README.en.md)
 
@@ -23,14 +23,19 @@
 | `figcraft` | 界面设计 |
 | `texturecraft` | 3D 纹理绘制 |
 | `craft-anything` | 看懂软件，再做出自己的 |
+| `anicraft` | 2D 矢量动画编辑 |
+| `materialcraft` | 节点式程序化材质设计 |
 | `solidcraft` | 参数化 3D CAD（Tangency Labs，社区应用） |
-| `artcraft` | AI 图像与视频创作 IDE（Tauri + npm 前端，只有 GUI） |
+| `fieldcraft` | 结构 / 热 / 流体仿真建模（Tangency Labs，社区应用，目前仅 `x86_64-linux`） |
+| `mailcraft` | 邮件 / 日历 / 联系人（UCS Labs，社区应用） |
+| `notecraft` | 笔记与画布（AlienTech，社区应用，仅 GUI） |
+| `artcraft` | AI 图像与视频创作 IDE（Tauri + WebKitGTK，仅 GUI） |
 
-除 `artcraft` 外，每个包通常提供 GUI 程序 `<名字>` 和命令行 / MCP 程序 `<名字>-cli`。`default` / `all` 是全部包的合集。
+除 `artcraft`、`notecraft` 外，每个包通常同时提供 GUI 程序 `<名字>` 与命令行 / MCP 程序 `<名字>-cli`，以及上游打包好的 `.desktop`、图标、MIME、metainfo、man 手册与 shell 补全。`default` / `all` 是当前架构下全部可用包的合集。
 
 未打包：`artcraftx`、`craft-launcher`。Web（wasm）版本亦不包含。
 
-支持平台：`x86_64-linux`、`aarch64-linux`（CI 目前只构建前者）。
+支持平台：`x86_64-linux`、`aarch64-linux`（CI 目前构建 `x86_64-linux`，双架构 URL/hash 均在 `pkgs/sources.json` 中同步维护）。
 
 ## 快速使用
 
@@ -46,11 +51,11 @@ nix build github:Biaogo/nixcraft   # 全部
 # flake.nix
 inputs.nixcraft = {
   url = "github:Biaogo/nixcraft";
-  # Optional: follow your own nixpkgs (needs rustc ≥ 1.95; unstable recommended)
+  # Optional: follow your own nixpkgs
   # inputs.nixpkgs.follows = "nixpkgs";
 };
 
-# In a NixOS module (or home-manager / nix-darwin equivalent):
+# In a NixOS module (or home-manager):
 {
   nixpkgs.overlays = [ inputs.nixcraft.overlays.default ];
   environment.systemPackages = with pkgs; [
@@ -78,25 +83,26 @@ nix.settings = {
 
 公钥来自 [Cachix API](https://cachix.org/api/v1/cache/biaogo)。若 fork 本仓库并推送缓存，请在 GitHub Actions 中配置 `CACHIX_AUTH_TOKEN`；**已在运行的 workflow 看不到中途新加的 Secret，需重新触发一次**。
 
-## CI
+## CI 与更新维护
 
-`.github/workflows/build.yml`：
+所有包的仓库、版本、双架构下载 URL 与 SRI hash 统一收口在 [`pkgs/sources.json`](pkgs/sources.json)，由 [`scripts/update-sources.py`](scripts/update-sources.py) 维护。
 
-- **触发**：每天 **00:00（Asia/Shanghai）**、`workflow_dispatch`、push 到 `main`（忽略只改 `flake.lock` 的提交）
-- **`force`**：即使已是最新 GitHub Release，也会构建并 `cachix push` / `pin`；**不会**改各包源的 lock 条目
-- **`bump_nixpkgs`**：定时任务**总会**执行 `nix flake update nixpkgs`；手动运行仅在勾选时执行。bump 会像 force 一样重建并推送全部包，并把新的 nixpkgs 锁经 `commit-lock` 写回（提交信息含 `[skip ci]`）。与 `force` 相互独立，可同时勾选
-- **包源**：多数包查询 `storytold/<包>` 最新 Release；`solidcraft` 查询 `tangency-labs/solidcraft`。与锁相同且未 force/bump 则跳过；有新版本则锁到该 tag，再构建、push、pin
-- **Cachix**：构建实际发生时若缺少 `CACHIX_AUTH_TOKEN`，推送步骤会失败。请取消后重新 `workflow_dispatch`（可开 force / bump_nixpkgs）
-- **回写**：`commit-lock` 合并有变更的包源节点以及（若有）nixpkgs 节点，由 github-actions[bot] 推送
+[`.github/workflows/build.yml`](.github/workflows/build.yml)：
+
+- **触发**：
+  - 每天 **00:00（Asia/Shanghai）**：检查全部包的最新 GitHub Release，仅重建并推送有新版本的包
+  - 每周日 **00:00（Asia/Shanghai）**：额外执行 `nix flake update nixpkgs` 并全量验证重建
+  - `workflow_dispatch`：支持 `force`（强制重推全部包，不改版本）与 `bump_nixpkgs`（更新 `nixpkgs` 并全量重建）
+  - push 到 `main`（忽略仅改 `flake.lock` 的提交）：按当前锁定版本构建并推送，不修改 `pkgs/sources.json`
+- **构建与回写**：构建矩阵直接从 `pkgs/sources.json` 动态读取；单个包构建通过后才上传更新片段并推送/pin 到 Cachix；`nixpkgs` 的 `flake.lock` 更新**仅在 `flake-check` 与全部包构建均成功时**才提交回 `main`（提交信息含 `[skip ci]`）
 
 ## 说明与限制
 
-- 默认 `doCheck = false`（上游测试较慢，部分需要 GPU 或语料）
-- 跟随 nixos-unstable（需要较新的 rustc）；嵌入 `craft-fonts` 以支持 CJK 字形
-- 程序通过 wrapper 设置 `LD_LIBRARY_PATH`（Wayland / X11 / Vulkan / dbus / alsa）；NixOS 请开启 `hardware.graphics.enable`
-- `pdfcraft` 对 `rten-gemm` 0.26 有一处针对 rustc 1.98 / LLVM 21 的临时补丁；上游升级该依赖后可能需调整
+- 直接打包上游官方预编译 Linux `.tar.gz`，通过 `autoPatchelfHook` 与 `autoAddDriverRunpath` 注入 ELF `RUNPATH`（含 `/run/opengl-driver/lib` 与 Wayland / X11 / Vulkan / GL / dbus / alsa / fontconfig），不通过 `LD_LIBRARY_PATH` 污染子进程；NixOS 请开启 `hardware.graphics.enable`
+- 新增一个应用只需在 `pkgs/sources.json` 增加 `repo` 与 `description`，再执行更新脚本即可
 
 ```sh
-nix fmt    # nixfmt-tree
-nix flake update photocraft-src
+nix fmt                                  # nixfmt-tree
+python3 scripts/update-sources.py        # 检查并更新全部包到最新 Release
+python3 scripts/update-sources.py --package photocraft
 ```

@@ -1,6 +1,6 @@
 # nixcraft
 
-Nix flake packaging of the Craft desktop apps. storytold packages come from `github:storytold/<pkg>`; `solidcraft` comes from [Tangency Labs](https://github.com/tangency-labs/solidcraft) (community app). Everything except ArtCraft (Tauri + npm) is pure Rust.
+Nix flake packaging the Craft desktop apps from their **official prebuilt Linux `.tar.gz` releases**. Includes the official storytold suite plus community apps from [Tangency Labs](https://github.com/tangency-labs) (`solidcraft`, `fieldcraft`), [UCS Labs](https://github.com/UCSLabs) (`mailcraft`), and [AlienTech](https://github.com/AlienTechSoftware) (`notecraft`). Everything except ArtCraft (Tauri + WebKitGTK) is pure Rust.
 
 [中文](README.md)
 
@@ -23,14 +23,19 @@ Nix flake packaging of the Craft desktop apps. storytold packages come from `git
 | `figcraft` | UI / interface design |
 | `texturecraft` | 3D texture painting |
 | `craft-anything` | Understand software, then craft your own |
+| `anicraft` | 2D vector animation editor |
+| `materialcraft` | Node-based procedural material designer |
 | `solidcraft` | Parametric 3D CAD (Tangency Labs, community app) |
-| `artcraft` | IDE for interactive AI image and video creation (Tauri + npm frontend, GUI only) |
+| `fieldcraft` | Structural, thermal, and fluid simulation modeler (Tangency Labs, community app, `x86_64-linux` only) |
+| `mailcraft` | Mail, calendar, and contacts client (UCS Labs, community app) |
+| `notecraft` | Notes, notebooks, and canvas pages (AlienTech, community app, GUI only) |
+| `artcraft` | IDE for interactive AI image and video creation (Tauri + WebKitGTK, GUI only) |
 
-Except `artcraft`, each package usually ships a GUI binary (`<name>`) and a CLI / MCP binary (`<name>-cli`). `default` / `all` is a symlinkJoin of every package.
+Except `artcraft` and `notecraft`, each package usually ships a GUI binary (`<name>`) and a CLI / MCP binary (`<name>-cli`), along with upstream `.desktop` entries, icons, MIME definitions, metainfo, man pages, and shell completions. `default` / `all` is a `symlinkJoin` of every package available for the target platform.
 
 Not packaged: `artcraftx`, `craft-launcher`. Web (wasm) builds are also omitted.
 
-Platforms: `x86_64-linux`, `aarch64-linux` (CI currently builds the former only).
+Platforms: `x86_64-linux`, `aarch64-linux` (CI builds `x86_64-linux`; URLs and hashes for both architectures are tracked in `pkgs/sources.json`).
 
 ## Quick start
 
@@ -46,11 +51,11 @@ nix build github:Biaogo/nixcraft   # everything
 # flake.nix
 inputs.nixcraft = {
   url = "github:Biaogo/nixcraft";
-  # Optional: follow your own nixpkgs (needs rustc ≥ 1.95; unstable recommended)
+  # Optional: follow your own nixpkgs
   # inputs.nixpkgs.follows = "nixpkgs";
 };
 
-# In a NixOS module (or home-manager / nix-darwin equivalent):
+# In a NixOS module (or home-manager):
 {
   nixpkgs.overlays = [ inputs.nixcraft.overlays.default ];
   environment.systemPackages = with pkgs; [
@@ -78,25 +83,26 @@ nix.settings = {
 
 The public key comes from the [Cachix API](https://cachix.org/api/v1/cache/biaogo). If you fork this repo and push to the cache, set `CACHIX_AUTH_TOKEN` in GitHub Actions. **A run that already started will not see a secret added mid-flight — start a new run.**
 
-## CI
+## CI and maintenance
 
-`.github/workflows/build.yml`:
+All package repos, release versions, and per-architecture URLs/SRI hashes live in [`pkgs/sources.json`](pkgs/sources.json), updated by [`scripts/update-sources.py`](scripts/update-sources.py).
 
-- **Triggers:** daily at **00:00 Asia/Shanghai**, `workflow_dispatch`, and pushes to `main` (ignores commits that only touch `flake.lock`)
-- **`force`:** build and `cachix push` / `pin` even when already on the latest Release; does **not** change per-package lock entries
-- **`bump_nixpkgs`:** scheduled runs **always** run `nix flake update nixpkgs`; on `workflow_dispatch` only when checked. A bump rebuilds and pushes every package (like force) and commits the new nixpkgs lock via `commit-lock` (`[skip ci]`). Independent of `force`; both can be enabled together
-- **Per package:** fetch the latest GitHub Release of `storytold/<pkg>`, or `tangency-labs/solidcraft` for `solidcraft`. Skip if it matches the pin and neither force nor bump is on; otherwise lock to that tag, build, push, and pin
-- **Cachix secret:** if a build runs and `CACHIX_AUTH_TOKEN` is missing, the push step **fails**. Cancel and re-dispatch (optionally with force / bump_nixpkgs)
-- **Commit-back:** `commit-lock` merges package lock nodes that changed plus the nixpkgs node when bumped, then pushes as github-actions[bot]
+[`.github/workflows/build.yml`](.github/workflows/build.yml):
+
+- **Triggers:**
+  - Daily at **00:00 Asia/Shanghai**: check latest GitHub Releases and rebuild/push only packages that changed
+  - Weekly on **Sunday 00:00 Asia/Shanghai**: also run `nix flake update nixpkgs` and rebuild every package
+  - `workflow_dispatch`: supports `force` (rebuild and re-push all packages without bumping versions) and `bump_nixpkgs`
+  - Push to `main` (ignoring commits that only touch `flake.lock`): build and push pinned versions without modifying `pkgs/sources.json`
+- **Build & commit-back:** matrix packages are read dynamically from `pkgs/sources.json`; each package's source update is only committed after `nix build` passes; a bumped `nixpkgs` `flake.lock` is **only committed when `flake-check` and every package build succeed** (bot commits include `[skip ci]`)
 
 ## Notes
 
-- `doCheck = false` by default (upstream tests are slow; some need a GPU or corpora)
-- Tracks nixos-unstable for a recent rustc; embeds `craft-fonts` for CJK glyphs
-- Binaries wrap `LD_LIBRARY_PATH` (Wayland / X11 / Vulkan / dbus / alsa); on NixOS enable `hardware.graphics.enable`
-- `pdfcraft` carries a temporary workaround for `rten-gemm` 0.26 vs rustc 1.98 / LLVM 21; it may need revisiting if that dependency bumps
+- Repackages upstream prebuilt Linux `.tar.gz` archives using `autoPatchelfHook` and `autoAddDriverRunpath` to set ELF `RUNPATH` (`/run/opengl-driver/lib` plus Wayland / X11 / Vulkan / GL / dbus / alsa / fontconfig) without polluting child processes via `LD_LIBRARY_PATH`; enable `hardware.graphics.enable` on NixOS
+- Adding a new app only requires adding its `repo` and `description` to `pkgs/sources.json` and running the update script
 
 ```sh
-nix fmt    # nixfmt-tree
-nix flake update photocraft-src
+nix fmt                                  # nixfmt-tree
+python3 scripts/update-sources.py        # check and update all packages
+python3 scripts/update-sources.py --package photocraft
 ```
