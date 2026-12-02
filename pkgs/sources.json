@@ -18,16 +18,16 @@
   "pdfcraft": {
     "repo": "storytold/pdfcraft",
     "description": "PDFCraft — PDF editor",
-    "version": "0.23.1",
-    "tag": "v0.23.1",
+    "version": "0.23.2",
+    "tag": "v0.23.2",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.tar.gz",
-        "hash": "sha256-y6K59CU47YCL0H46T1JtfrvXOj9pWwtdSSMu78jNlDU="
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.tar.gz",
+        "hash": "sha256-gihdRb2cpFCsRTEyjUW7JfGmBjzpqO8+gMp2V46khX4="
       },
       "aarch64-linux": {
-        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.tar.gz",
-        "hash": "sha256-BMYQWVTC2G+aAZDPzcL6VKuqZQs3UpaSV696oUjWUKI="
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.tar.gz",
+        "hash": "sha256-d6feDgc4kbYLR/EUrKKSdi/NmOeLTNtOsG+nQihO9fM="
       }
     }
   },
@@ -319,16 +319,16 @@
   "notecraft": {
     "repo": "AlienTechSoftware/notecraft",
     "description": "NoteCraft — notes, notebooks, and canvas pages",
-    "version": "0.0.24",
-    "tag": "v0.0.24",
+    "version": "0.0.25",
+    "tag": "v0.0.25",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.24/notecraft-0.0.24-linux-x86_64.tar.gz",
-        "hash": "sha256-iJXptF5/9PnY4fiRK5G9KjuJaS4DtZs+ktdsjtCfHro="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.25/notecraft-0.0.25-linux-x86_64.tar.gz",
+        "hash": "sha256-u3WxXOM7MNUJOFYGziwjpuPYtsaF7RZyIsYvhyi7uio="
       },
       "aarch64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.24/notecraft-0.0.24-linux-aarch64.tar.gz",
-        "hash": "sha256-2wxAz4ToFLIBripRGfPSk6lcAzvtXtKIufKKjnU3ppg="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.25/notecraft-0.0.25-linux-aarch64.tar.gz",
+        "hash": "sha256-qx78F39BrXv2rn399pFYIpudGGhkR0JdvVK5+j+vFk0="
       }
     }
   },
