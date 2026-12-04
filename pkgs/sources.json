@@ -66,16 +66,16 @@
   "wordcraft": {
     "repo": "storytold/wordcraft",
     "description": "WordCraft — word processor",
-    "version": "0.19.1",
-    "tag": "v0.19.1",
+    "version": "0.20.1",
+    "tag": "v0.20.1",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-linux-x86_64.tar.gz",
-        "hash": "sha256-7I2MwrkgSsA9E4DOyRDe/fLohQ2T6bh9YYTq/vYZaLQ="
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.tar.gz",
+        "hash": "sha256-NG7zlE8jh4Ovuv9etPSM2hoBokKVBbO0EEpbQO64z7I="
       },
       "aarch64-linux": {
-        "url": "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-linux-aarch64.tar.gz",
-        "hash": "sha256-Y9iy4CDSQQALVls4bNBbuiLQuXxIS18RwJzGMeUXSco="
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.tar.gz",
+        "hash": "sha256-iBQ6gf+xkM94ha0Uy0QeBtm8dJwg9nPMARleV4I5FoM="
       }
     }
   },
@@ -274,16 +274,16 @@
   "solidcraft": {
     "repo": "tangency-labs/solidcraft",
     "description": "SolidCraft — parametric 3D CAD",
-    "version": "0.54.1",
-    "tag": "v0.54.1",
+    "version": "0.55.0",
+    "tag": "v0.55.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.54.1/solidcraft-0.54.1-linux-x86_64.tar.gz",
-        "hash": "sha256-cdP3rb866XG/uCF9Ns/eZWcI8iHQI9jj4UX3IchIVxE="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.55.0/solidcraft-0.55.0-linux-x86_64.tar.gz",
+        "hash": "sha256-3GICrJ/xRS+JaJpgtJUoTf+cdEi6ywBKSHz71FdklKs="
       },
       "aarch64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.54.1/solidcraft-0.54.1-linux-aarch64.tar.gz",
-        "hash": "sha256-4GRlMeex9CBG3SpYctdmK7RgIDtXpqyg98awx/pwa/U="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.55.0/solidcraft-0.55.0-linux-aarch64.tar.gz",
+        "hash": "sha256-l7VTjTderg7SXFft8VE26bShApGguguqzM2vjf9Q+8s="
       }
     }
   },
@@ -319,16 +319,16 @@
   "notecraft": {
     "repo": "AlienTechSoftware/notecraft",
     "description": "NoteCraft — notes, notebooks, and canvas pages",
-    "version": "0.0.27",
-    "tag": "v0.0.27",
+    "version": "0.0.29",
+    "tag": "v0.0.29",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.27/notecraft-0.0.27-linux-x86_64.tar.gz",
-        "hash": "sha256-cGRao7RI4B8tR15PynCbKNvpCYp7TnQRFQNmY6ZJubI="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.29/notecraft-0.0.29-linux-x86_64.tar.gz",
+        "hash": "sha256-8+YmWdXtiYByDubQK6Xwu1//OvUqbtHZIsg4XaVwiZk="
       },
       "aarch64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.27/notecraft-0.0.27-linux-aarch64.tar.gz",
-        "hash": "sha256-Aqh4rOIrFvv0jFtyE6V6BlGOjDbtyUIXyusVwMOtTR8="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.29/notecraft-0.0.29-linux-aarch64.tar.gz",
+        "hash": "sha256-xfktVWovocgvVnbqgSlTzhUsNzFoUnLHHtQLEFsgPkE="
       }
     }
   },
