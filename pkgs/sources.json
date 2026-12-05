@@ -319,16 +319,16 @@
   "notecraft": {
     "repo": "AlienTechSoftware/notecraft",
     "description": "NoteCraft — notes, notebooks, and canvas pages",
-    "version": "0.0.29",
-    "tag": "v0.0.29",
+    "version": "0.0.30",
+    "tag": "v0.0.30",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.29/notecraft-0.0.29-linux-x86_64.tar.gz",
-        "hash": "sha256-8+YmWdXtiYByDubQK6Xwu1//OvUqbtHZIsg4XaVwiZk="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.30/notecraft-0.0.30-linux-x86_64.tar.gz",
+        "hash": "sha256-gdv7QXEy4id/Buan1VjqccHFC+30vPHUa/oAj/SLla8="
       },
       "aarch64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.29/notecraft-0.0.29-linux-aarch64.tar.gz",
-        "hash": "sha256-xfktVWovocgvVnbqgSlTzhUsNzFoUnLHHtQLEFsgPkE="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.30/notecraft-0.0.30-linux-aarch64.tar.gz",
+        "hash": "sha256-uUBXGPfpX+mDfof48gZUHPsrzIkCFbgOmphEGeWtgPU="
       }
     }
   },
