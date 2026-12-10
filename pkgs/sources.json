@@ -66,16 +66,16 @@
   "wordcraft": {
     "repo": "storytold/wordcraft",
     "description": "WordCraft — word processor",
-    "version": "0.20.2",
-    "tag": "v0.20.2",
+    "version": "0.21.0",
+    "tag": "v0.21.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.tar.gz",
-        "hash": "sha256-kAUsM7GL7fu7HHZ7GiqWIb4hCu+hOATyyliVkbZZM5o="
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-x86_64.tar.gz",
+        "hash": "sha256-wlKKkqGO7Te9GUOTI8+G+2fQUIi1ye+SWlEFwum13ec="
       },
       "aarch64-linux": {
-        "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.tar.gz",
-        "hash": "sha256-zA4wRXbPxdp2q/aQc2QB8abYntzKAV/HBppKlaOCKBs="
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-aarch64.tar.gz",
+        "hash": "sha256-zMX+ewtwXBPderE28WpiaJ9Yp6u9hfP5jalzVIizsL4="
       }
     }
   },
@@ -210,16 +210,16 @@
   "texturecraft": {
     "repo": "storytold/texturecraft",
     "description": "TextureCraft — 3D texture painting",
-    "version": "0.7.2",
-    "tag": "v0.7.2",
+    "version": "0.7.3",
+    "tag": "v0.7.3",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.tar.gz",
-        "hash": "sha256-nOLv7FRq3fOcwIn+5VY96WJpaQrmMhf9Gz+IMjXcfjQ="
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.tar.gz",
+        "hash": "sha256-9g4K/theipqOrF2PiA8eB2LATqNnM8wr1l/yvqweLU4="
       },
       "aarch64-linux": {
-        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-aarch64.tar.gz",
-        "hash": "sha256-I++XedTe3XKY7PK1IGRNkSUYhkeP0fWib/Gy/ZgBrp0="
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-aarch64.tar.gz",
+        "hash": "sha256-99HvqIz5xRhqRsfvuDp9xuPJL9hON5JwX08OSsCfLkc="
       }
     }
   },
@@ -274,28 +274,28 @@
   "solidcraft": {
     "repo": "tangency-labs/solidcraft",
     "description": "SolidCraft — parametric 3D CAD",
-    "version": "0.59.0",
-    "tag": "v0.59.0",
+    "version": "0.60.0",
+    "tag": "v0.60.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.59.0/solidcraft-0.59.0-linux-x86_64.tar.gz",
-        "hash": "sha256-F7HAq9Up+HAehmvOVKwZNRceffDmN2Np7xFN9++IbE4="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.60.0/solidcraft-0.60.0-linux-x86_64.tar.gz",
+        "hash": "sha256-yUymh6SLWinzmIfoymIEGMnoF8jwWTBUq27OfVl/pW8="
       },
       "aarch64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.59.0/solidcraft-0.59.0-linux-aarch64.tar.gz",
-        "hash": "sha256-FwLS9/hDfY4IcEheEYCkIMmVoVj6zgW7KhZD+zrh0Fk="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.60.0/solidcraft-0.60.0-linux-aarch64.tar.gz",
+        "hash": "sha256-ufy/QMpaELILnct54ma5/BRslJWKXUm4OIWPgsvca5Y="
       }
     }
   },
   "fieldcraft": {
     "repo": "tangency-labs/fieldcraft",
     "description": "FieldCraft — structural, thermal, and fluid simulation modeler",
-    "version": "0.9.1",
-    "tag": "v0.9.1",
+    "version": "0.10.1",
+    "tag": "v0.10.1",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/tangency-labs/fieldcraft/releases/download/v0.9.1/fieldcraft-0.9.1-linux-x86_64.tar.gz",
-        "hash": "sha256-w1KN8AEp4JXOTKtcazHoSOZsRLHGhdFCR1y9MQ/5DHs="
+        "url": "https://github.com/tangency-labs/fieldcraft/releases/download/v0.10.1/fieldcraft-0.10.1-linux-x86_64.tar.gz",
+        "hash": "sha256-uORLqADKGvX3ZtB/vvIPojAM76KV7hQl9xYrZrEophg="
       }
     }
   },
@@ -303,32 +303,32 @@
     "repo": "UCSLabs/mailcraft",
     "description": "MailCraft — mail, calendar, and contacts client",
     "homepage": "https://mailcraft.work",
-    "version": "0.16.0",
-    "tag": "v0.16.0",
+    "version": "0.17.0",
+    "tag": "v0.17.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/UCSLabs/mailcraft/releases/download/v0.16.0/mailcraft-0.16.0-linux-x86_64.tar.gz",
-        "hash": "sha256-eytobuknd3OvYAa4bzHOxzcMuTMVsIDr9nf080b9FpU="
+        "url": "https://github.com/UCSLabs/mailcraft/releases/download/v0.17.0/mailcraft-0.17.0-linux-x86_64.tar.gz",
+        "hash": "sha256-4L79NlejnvqmReAQR5oLuXzpXeVrjpRHArgmLFV4nWw="
       },
       "aarch64-linux": {
-        "url": "https://github.com/UCSLabs/mailcraft/releases/download/v0.16.0/mailcraft-0.16.0-linux-aarch64.tar.gz",
-        "hash": "sha256-C3hAWl9moNJfJs/+CtBGtXDblXmXjlvVwwkOy3/UyYA="
+        "url": "https://github.com/UCSLabs/mailcraft/releases/download/v0.17.0/mailcraft-0.17.0-linux-aarch64.tar.gz",
+        "hash": "sha256-T3z/9Tzm1hSbjmS5uk6iSiJQjvhgvqfu/eSiOKfstl4="
       }
     }
   },
   "notecraft": {
     "repo": "AlienTechSoftware/notecraft",
     "description": "NoteCraft — notes, notebooks, and canvas pages",
-    "version": "0.0.31",
-    "tag": "v0.0.31",
+    "version": "0.0.32",
+    "tag": "v0.0.32",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.31/notecraft-0.0.31-linux-x86_64.tar.gz",
-        "hash": "sha256-wjYhPuSTifkx71gtM6oJqkSXk2Uoua7JpmoVCz2WjLg="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.32/notecraft-0.0.32-linux-x86_64.tar.gz",
+        "hash": "sha256-pUqMSKfvNvojamhCCyfa4fPFtYBJp2btES4z0/rQ5f8="
       },
       "aarch64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.31/notecraft-0.0.31-linux-aarch64.tar.gz",
-        "hash": "sha256-1ZIkjSmJS2L9r/lsGZCpNZQZVhEj+7mEcRGEDpy4LnA="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.32/notecraft-0.0.32-linux-aarch64.tar.gz",
+        "hash": "sha256-hlZWFXMN1SS9AAMlIFn3xR53wC2hIrOSGf5JNuHzTfI="
       }
     }
   },
