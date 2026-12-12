@@ -274,16 +274,16 @@
   "solidcraft": {
     "repo": "tangency-labs/solidcraft",
     "description": "SolidCraft — parametric 3D CAD",
-    "version": "0.61.0",
-    "tag": "v0.61.0",
+    "version": "0.62.0",
+    "tag": "v0.62.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.61.0/solidcraft-0.61.0-linux-x86_64.tar.gz",
-        "hash": "sha256-+q2IYN6XvQKD+el4QzMON2RwyG1qeb7QlLB1F28RpPE="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.62.0/solidcraft-0.62.0-linux-x86_64.tar.gz",
+        "hash": "sha256-1HPj5n0dmiS4kwkMUz3d0n7cJ1KI5NbrOBmREXPCvxw="
       },
       "aarch64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.61.0/solidcraft-0.61.0-linux-aarch64.tar.gz",
-        "hash": "sha256-lvUWP8/PaqKMMjX+BoHtYr1mZDsKLnPE/QWgxmiSBbs="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.62.0/solidcraft-0.62.0-linux-aarch64.tar.gz",
+        "hash": "sha256-WVWBudS9XI0ccrwDvtqAC74r+ymu/RgEjm3w2aGPG5Q="
       }
     }
   },
@@ -319,16 +319,16 @@
   "notecraft": {
     "repo": "AlienTechSoftware/notecraft",
     "description": "NoteCraft — notes, notebooks, and canvas pages",
-    "version": "0.0.33",
-    "tag": "v0.0.33",
+    "version": "0.0.34",
+    "tag": "v0.0.34",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.33/notecraft-0.0.33-linux-x86_64.tar.gz",
-        "hash": "sha256-QGMOMB2eBIPncXH3JOtHn82ZihAuU40y5tKsDKFOd3k="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.34/notecraft-0.0.34-linux-x86_64.tar.gz",
+        "hash": "sha256-PEAe7clnuyt72THavRW2qCTzG9mG2f4YlhMq7D00pbE="
       },
       "aarch64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.33/notecraft-0.0.33-linux-aarch64.tar.gz",
-        "hash": "sha256-KgDgeF4ntgjtI/c4seb8tggte2VAUaOcrQ5Q+ROar4E="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.34/notecraft-0.0.34-linux-aarch64.tar.gz",
+        "hash": "sha256-MMqrfKTYC7gwj7nwe4tzeQOLPvqQzDMI6gEcKdknAAY="
       }
     }
   },
