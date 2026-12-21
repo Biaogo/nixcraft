@@ -82,16 +82,16 @@
   "vectorcraft": {
     "repo": "storytold/vectorcraft",
     "description": "VectorCraft — vector graphics editor",
-    "version": "0.26.0",
-    "tag": "v0.26.0",
+    "version": "0.27.0",
+    "tag": "v0.27.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-x86_64.tar.gz",
-        "hash": "sha256-Rq8QVCnb95nhFQEj7RnkDFRuz+Knept5Cim3Q4zkhpE="
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-linux-x86_64.tar.gz",
+        "hash": "sha256-HRvqo2+3AcUDorSXO9nZpALzVXeba2iON1WoSDouGPc="
       },
       "aarch64-linux": {
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-aarch64.tar.gz",
-        "hash": "sha256-H+DOIm/wYKaUdil1JGB3p+j3qjHdhCQaj9ga3MYEF7w="
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-linux-aarch64.tar.gz",
+        "hash": "sha256-GkoxlbjMjpoUGtOYdFzNQybLko1aP7ZCAOs979fhDvg="
       }
     }
   },
@@ -319,16 +319,16 @@
   "notecraft": {
     "repo": "AlienTechSoftware/notecraft",
     "description": "NoteCraft — notes, notebooks, and canvas pages",
-    "version": "0.0.40",
-    "tag": "v0.0.40",
+    "version": "0.0.41",
+    "tag": "v0.0.41",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.40/notecraft-0.0.40-linux-x86_64.tar.gz",
-        "hash": "sha256-ry9ed2/ANg/RJIe+e+Fnu8XUi3M4NduOeGifzf10QAI="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.41/notecraft-0.0.41-linux-x86_64.tar.gz",
+        "hash": "sha256-tIoPEuX4+ZQI26bDUnDRE2R9XNufMgkwzQ4cGf969/8="
       },
       "aarch64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.40/notecraft-0.0.40-linux-aarch64.tar.gz",
-        "hash": "sha256-aeCB8dYogKtpqbnIl8dD/chjxRbChW5STJ6BzxvR2+Y="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.41/notecraft-0.0.41-linux-aarch64.tar.gz",
+        "hash": "sha256-hqnXW9am0AqQid4VLMjb8sslh9uqLFZTCqUd7EijDTw="
       }
     }
   },
