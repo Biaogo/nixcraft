@@ -66,16 +66,16 @@
   "wordcraft": {
     "repo": "storytold/wordcraft",
     "description": "WordCraft — word processor",
-    "version": "0.21.0",
-    "tag": "v0.21.0",
+    "version": "0.22.0",
+    "tag": "v0.22.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-x86_64.tar.gz",
-        "hash": "sha256-wlKKkqGO7Te9GUOTI8+G+2fQUIi1ye+SWlEFwum13ec="
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.22.0/wordcraft-0.22.0-linux-x86_64.tar.gz",
+        "hash": "sha256-ROYZwQk5rzjclLEKUJLz1CeJmx2vrWEZpbgq6oANYpM="
       },
       "aarch64-linux": {
-        "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-aarch64.tar.gz",
-        "hash": "sha256-zMX+ewtwXBPderE28WpiaJ9Yp6u9hfP5jalzVIizsL4="
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.22.0/wordcraft-0.22.0-linux-aarch64.tar.gz",
+        "hash": "sha256-3UiJubL+7qZRUxnTjBpRNwMKX6dY5c18n+0AP+1zU9o="
       }
     }
   },
@@ -274,16 +274,16 @@
   "solidcraft": {
     "repo": "tangency-labs/solidcraft",
     "description": "SolidCraft — parametric 3D CAD",
-    "version": "0.69.1",
-    "tag": "v0.69.1",
+    "version": "0.70.0",
+    "tag": "v0.70.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.69.1/solidcraft-0.69.1-linux-x86_64.tar.gz",
-        "hash": "sha256-wDKrYA6N0HgMfhkObr1RPTCss/DCt9NTi2BFooNXsnE="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.70.0/solidcraft-0.70.0-linux-x86_64.tar.gz",
+        "hash": "sha256-Ve0qBZ9T2Erg6EyLlXKHi25tn5xuQ8iKJ6AIkIWTuno="
       },
       "aarch64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.69.1/solidcraft-0.69.1-linux-aarch64.tar.gz",
-        "hash": "sha256-k+MyR44nxh5wMcVHS9adosjwb+GHuJBGH17aURpqOoY="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.70.0/solidcraft-0.70.0-linux-aarch64.tar.gz",
+        "hash": "sha256-e0NJEqIA9mHDAzslHIfpRPatP3OZnWkSX43Ks2p/bH0="
       }
     }
   },
