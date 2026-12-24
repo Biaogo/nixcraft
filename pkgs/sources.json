@@ -274,16 +274,16 @@
   "solidcraft": {
     "repo": "tangency-labs/solidcraft",
     "description": "SolidCraft — parametric 3D CAD",
-    "version": "0.70.0",
-    "tag": "v0.70.0",
+    "version": "0.71.0",
+    "tag": "v0.71.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.70.0/solidcraft-0.70.0-linux-x86_64.tar.gz",
-        "hash": "sha256-Ve0qBZ9T2Erg6EyLlXKHi25tn5xuQ8iKJ6AIkIWTuno="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.71.0/solidcraft-0.71.0-linux-x86_64.tar.gz",
+        "hash": "sha256-ZAgtM90Zumqdbrs92jgdT+sr4ayZqBBemhbtTmyahhc="
       },
       "aarch64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.70.0/solidcraft-0.70.0-linux-aarch64.tar.gz",
-        "hash": "sha256-e0NJEqIA9mHDAzslHIfpRPatP3OZnWkSX43Ks2p/bH0="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.71.0/solidcraft-0.71.0-linux-aarch64.tar.gz",
+        "hash": "sha256-AojnOsGTMhciA1Av8rw1Zl/LqJ0CtmzNenLfkYmF3ck="
       }
     }
   },
@@ -303,16 +303,16 @@
     "repo": "UCSLabs/mailcraft",
     "description": "MailCraft — mail, calendar, and contacts client",
     "homepage": "https://mailcraft.work",
-    "version": "0.18.0",
-    "tag": "v0.18.0",
+    "version": "0.19.0",
+    "tag": "v0.19.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/UCSLabs/mailcraft/releases/download/v0.18.0/mailcraft-0.18.0-linux-x86_64.tar.gz",
-        "hash": "sha256-0jMPULQcaobdLE+tf0IrO8LdIzqJEiIT6HNbJ8M+CnA="
+        "url": "https://github.com/UCSLabs/mailcraft/releases/download/v0.19.0/mailcraft-0.19.0-linux-x86_64.tar.gz",
+        "hash": "sha256-j2v6deBRKXV4I2xYYJbf1RnU9fJsWsNYKRkGNRGfzl4="
       },
       "aarch64-linux": {
-        "url": "https://github.com/UCSLabs/mailcraft/releases/download/v0.18.0/mailcraft-0.18.0-linux-aarch64.tar.gz",
-        "hash": "sha256-lkhjgq7wjRdJx1PDIF0kkQG4/ZQFn5R/+5WxLDgskTM="
+        "url": "https://github.com/UCSLabs/mailcraft/releases/download/v0.19.0/mailcraft-0.19.0-linux-aarch64.tar.gz",
+        "hash": "sha256-k2BwtG5QeOIDhiGG0InFoWKY1nHXMgntml3r/X8975c="
       }
     }
   },
