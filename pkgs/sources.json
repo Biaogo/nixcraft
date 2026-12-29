@@ -2,16 +2,16 @@
   "photocraft": {
     "repo": "storytold/photocraft",
     "description": "PhotoCraft — layered image editor",
-    "version": "0.24.6",
-    "tag": "v0.24.6",
+    "version": "0.25.0",
+    "tag": "v0.25.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.tar.gz",
-        "hash": "sha256-tP4llN8UgaPCQ0js+qsmEehZT3Vzc7cJdfWAJjWieFk="
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-linux-x86_64.tar.gz",
+        "hash": "sha256-P6L9K9YbntdwOyp/q/f+N009vyMYOI/PMGBdB2OSA4w="
       },
       "aarch64-linux": {
-        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.tar.gz",
-        "hash": "sha256-MpCZze4gqLt5ONgOgM8dGcC3C+G6NZ1lOq61mLrUTn8="
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-linux-aarch64.tar.gz",
+        "hash": "sha256-B1O+ZevNjf8J3gHORJgjKxcjDoiSX3CUvNFunx+w154="
       }
     }
   },
@@ -274,16 +274,16 @@
   "solidcraft": {
     "repo": "tangency-labs/solidcraft",
     "description": "SolidCraft — parametric 3D CAD",
-    "version": "0.76.0",
-    "tag": "v0.76.0",
+    "version": "0.77.0",
+    "tag": "v0.77.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.76.0/solidcraft-0.76.0-linux-x86_64.tar.gz",
-        "hash": "sha256-SEL9OAqS8uCUNmyY6ikHaP5xrXtyUvngjm/Mep3DhUI="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.77.0/solidcraft-0.77.0-linux-x86_64.tar.gz",
+        "hash": "sha256-7JaA6zqinywE19kOi4gpAbohp3sCYQGr8oA7+dlHfDA="
       },
       "aarch64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.76.0/solidcraft-0.76.0-linux-aarch64.tar.gz",
-        "hash": "sha256-gWr7l/fK53b/TFT6nkLtIl5h/hNIOY2CqmDhtno9ACA="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.77.0/solidcraft-0.77.0-linux-aarch64.tar.gz",
+        "hash": "sha256-sD9Xa22EDb8lsfT0lwd5dREM9LSne6eEBfXrX+brb6k="
       }
     }
   },
@@ -319,16 +319,16 @@
   "notecraft": {
     "repo": "AlienTechSoftware/notecraft",
     "description": "NoteCraft — notes, notebooks, and canvas pages",
-    "version": "0.0.44",
-    "tag": "v0.0.44",
+    "version": "0.0.45",
+    "tag": "v0.0.45",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.44/notecraft-0.0.44-linux-x86_64.tar.gz",
-        "hash": "sha256-g3ZtKcbIl1naRvU5BmICHxjF36vUUkEV9h8x2mXNa20="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.45/notecraft-0.0.45-linux-x86_64.tar.gz",
+        "hash": "sha256-F3sC3csJ6q5boB3F0J/vs6r/6mFI+SWXOFqMuGezYcM="
       },
       "aarch64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.44/notecraft-0.0.44-linux-aarch64.tar.gz",
-        "hash": "sha256-+zetShOKcrrsAOtdN92Ps/bHiLIMlymDVpdyDwenJr4="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.45/notecraft-0.0.45-linux-aarch64.tar.gz",
+        "hash": "sha256-S2L6aTuBhPMa+PHDJ8dB39PDna0Hybjkx9/FimGKDSs="
       }
     }
   },
