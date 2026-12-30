@@ -6,38 +6,378 @@
 
 ## 包含的软件包
 
-| 包名 | 说明 |
-| --- | --- |
-| `photocraft` | 图层图像编辑 |
-| `pdfcraft` | PDF 编辑 |
-| `filmcraft` | 视频编辑 |
-| `lightcraft` | 相册与非破坏性 RAW 冲印 |
-| `wordcraft` | 文字处理 |
-| `vectorcraft` | 矢量图形 |
-| `effectcraft` | 动态图形 / 特效 |
-| `gridcraft` | 电子表格 |
-| `cadcraft` | CAD 建模 |
-| `designcraft` | 平面设计 |
-| `deckcraft` | 演示文稿 |
-| `soundcraft` | 音频编辑 |
-| `figcraft` | 界面设计 |
-| `texturecraft` | 3D 纹理绘制 |
-| `craft-anything` | 看懂软件，再做出自己的 |
-| `anicraft` | 2D 矢量动画编辑 |
-| `materialcraft` | 节点式程序化材质设计 |
-| `fontcraft` | 字体管理 |
-| `stencilcraft` | 切割 / 模板排版工具（早期开发） |
-| `solidcraft` | 参数化 3D CAD（Tangency Labs，社区应用） |
-| `fieldcraft` | 结构 / 热 / 流体仿真建模（Tangency Labs，社区应用，目前仅 `x86_64-linux`） |
-| `pcbcraft` | 电子 / PCB 设计（Tangency Labs，社区应用，目前仅 `x86_64-linux`） |
-| `mailcraft` | 邮件 / 日历 / 联系人（UCS Labs，社区应用） |
-| `projectcraft` | 项目排期（UCS Labs，社区应用） |
-| `paramaxis` | 参数化 BIM 建模，带 MCP（UCS Labs，社区应用） |
-| `veil` | 端到端加密视频通话（UCS Labs，社区应用，目前仅 `x86_64-linux`） |
-| `notecraft` | 笔记与画布（AlienTech，社区应用，仅 GUI） |
-| `pubcraft` | 桌面排版（AlienTech，社区应用） |
-| `artcraft` | AI 图像与视频创作 IDE（Tauri + WebKitGTK，仅 GUI） |
-| `clash-verge-rev` | Clash Verge Rev — 基于 Tauri 的 Clash GUI（上游 `.deb`，仅 GUI） |
+<!-- BEGIN GENERATED PACKAGE DOCS -->
+### Storytold 官方应用
+
+<details>
+<summary><strong>photocraft</strong> — 图层图像编辑</summary>
+
+- **版本**: 0.25.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/photocraft
+- **用法**: `nix run github:Biaogo/nixcraft#photocraft`
+
+</details>
+
+<details>
+<summary><strong>pdfcraft</strong> — PDF 编辑</summary>
+
+- **版本**: 0.23.2
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/pdfcraft
+- **用法**: `nix run github:Biaogo/nixcraft#pdfcraft`
+
+</details>
+
+<details>
+<summary><strong>filmcraft</strong> — 视频编辑</summary>
+
+- **版本**: 0.21.1
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/filmcraft
+- **用法**: `nix run github:Biaogo/nixcraft#filmcraft`
+
+</details>
+
+<details>
+<summary><strong>lightcraft</strong> — 相册与非破坏性 RAW 冲印</summary>
+
+- **版本**: 0.24.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/lightcraft
+- **用法**: `nix run github:Biaogo/nixcraft#lightcraft`
+
+</details>
+
+<details>
+<summary><strong>wordcraft</strong> — 文字处理</summary>
+
+- **版本**: 0.22.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/wordcraft
+- **用法**: `nix run github:Biaogo/nixcraft#wordcraft`
+
+</details>
+
+<details>
+<summary><strong>vectorcraft</strong> — 矢量图形</summary>
+
+- **版本**: 0.27.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/vectorcraft
+- **用法**: `nix run github:Biaogo/nixcraft#vectorcraft`
+
+</details>
+
+<details>
+<summary><strong>effectcraft</strong> — 动态图形 / 特效</summary>
+
+- **版本**: 0.27.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/effectcraft
+- **用法**: `nix run github:Biaogo/nixcraft#effectcraft`
+
+</details>
+
+<details>
+<summary><strong>gridcraft</strong> — 电子表格</summary>
+
+- **版本**: 0.20.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/gridcraft
+- **用法**: `nix run github:Biaogo/nixcraft#gridcraft`
+
+</details>
+
+<details>
+<summary><strong>cadcraft</strong> — CAD 建模</summary>
+
+- **版本**: 0.22.1
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/cadcraft
+- **用法**: `nix run github:Biaogo/nixcraft#cadcraft`
+
+</details>
+
+<details>
+<summary><strong>designcraft</strong> — 平面设计</summary>
+
+- **版本**: 0.23.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/designcraft
+- **用法**: `nix run github:Biaogo/nixcraft#designcraft`
+
+</details>
+
+<details>
+<summary><strong>deckcraft</strong> — 演示文稿</summary>
+
+- **版本**: 0.21.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/deckcraft
+- **用法**: `nix run github:Biaogo/nixcraft#deckcraft`
+
+</details>
+
+<details>
+<summary><strong>soundcraft</strong> — 音频编辑</summary>
+
+- **版本**: 0.21.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/soundcraft
+- **用法**: `nix run github:Biaogo/nixcraft#soundcraft`
+
+</details>
+
+<details>
+<summary><strong>figcraft</strong> — 界面设计</summary>
+
+- **版本**: 0.21.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/figcraft
+- **用法**: `nix run github:Biaogo/nixcraft#figcraft`
+
+</details>
+
+<details>
+<summary><strong>texturecraft</strong> — 3D 纹理绘制</summary>
+
+- **版本**: 0.7.4
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/texturecraft
+- **用法**: `nix run github:Biaogo/nixcraft#texturecraft`
+
+</details>
+
+<details>
+<summary><strong>craft-anything</strong> — 看懂软件，再做出自己的</summary>
+
+- **版本**: 0.7.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/craft-anything
+- **用法**: `nix run github:Biaogo/nixcraft#craft-anything`
+
+</details>
+
+<details>
+<summary><strong>anicraft</strong> — 2D 矢量动画编辑</summary>
+
+- **版本**: 0.3.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/anicraft
+- **用法**: `nix run github:Biaogo/nixcraft#anicraft`
+
+</details>
+
+<details>
+<summary><strong>materialcraft</strong> — 节点式程序化材质设计</summary>
+
+- **版本**: 0.5.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/materialcraft
+- **用法**: `nix run github:Biaogo/nixcraft#materialcraft`
+
+</details>
+
+<details>
+<summary><strong>fontcraft</strong> — 字体管理</summary>
+
+- **版本**: 0.2.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/fontcraft
+- **用法**: `nix run github:Biaogo/nixcraft#fontcraft`
+
+</details>
+
+<details>
+<summary><strong>stencilcraft</strong> — 切割 / 模板排版工具（早期开发）</summary>
+
+- **版本**: 0.1.1
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/storytold/stencilcraft
+- **用法**: `nix run github:Biaogo/nixcraft#stencilcraft`
+
+</details>
+
+<details>
+<summary><strong>artcraft</strong> — AI 图像与视频创作 IDE（Tauri + WebKitGTK，仅 GUI）</summary>
+
+- **版本**: 0.41.1
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`（Tauri）
+- **许可证**: MIT
+- **主页**: https://getartcraft.com
+- **用法**: `nix run github:Biaogo/nixcraft#artcraft`
+
+</details>
+
+### Tangency Labs 社区应用
+
+<details>
+<summary><strong>solidcraft</strong> — 参数化 3D CAD（Tangency Labs，社区应用）</summary>
+
+- **版本**: 0.77.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/tangency-labs/solidcraft
+- **用法**: `nix run github:Biaogo/nixcraft#solidcraft`
+
+</details>
+
+<details>
+<summary><strong>fieldcraft</strong> — 结构 / 热 / 流体仿真建模（Tangency Labs，社区应用）</summary>
+
+- **版本**: 0.11.0
+- **平台**: `x86_64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/tangency-labs/fieldcraft
+- **用法**: `nix run github:Biaogo/nixcraft#fieldcraft`
+
+</details>
+
+<details>
+<summary><strong>pcbcraft</strong> — 电子 / PCB 设计（Tangency Labs，社区应用）</summary>
+
+- **版本**: 0.4.0
+- **平台**: `x86_64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/tangency-labs/pcbcraft
+- **用法**: `nix run github:Biaogo/nixcraft#pcbcraft`
+
+</details>
+
+### UCS Labs 社区应用
+
+<details>
+<summary><strong>mailcraft</strong> — 邮件 / 日历 / 联系人（UCS Labs，社区应用）</summary>
+
+- **版本**: 0.19.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://mailcraft.work
+- **用法**: `nix run github:Biaogo/nixcraft#mailcraft`
+
+</details>
+
+<details>
+<summary><strong>projectcraft</strong> — 项目排期（UCS Labs，社区应用）</summary>
+
+- **版本**: 0.1.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/UCSLabs/projectcraft
+- **用法**: `nix run github:Biaogo/nixcraft#projectcraft`
+
+</details>
+
+<details>
+<summary><strong>paramaxis</strong> — 参数化 BIM 建模，带 MCP（UCS Labs，社区应用）</summary>
+
+- **版本**: 0.1.2
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/UCSLabs/paramaxis
+- **用法**: `nix run github:Biaogo/nixcraft#paramaxis`
+
+</details>
+
+<details>
+<summary><strong>veil</strong> — 端到端加密视频通话（UCS Labs，社区应用）</summary>
+
+- **版本**: 0.1.20
+- **平台**: `x86_64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/UCSLabs/veil
+- **用法**: `nix run github:Biaogo/nixcraft#veil`
+
+</details>
+
+### AlienTech 社区应用
+
+<details>
+<summary><strong>notecraft</strong> — 笔记与画布（AlienTech，社区应用，仅 GUI）</summary>
+
+- **版本**: 0.0.45
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/AlienTechSoftware/notecraft
+- **用法**: `nix run github:Biaogo/nixcraft#notecraft`
+
+</details>
+
+<details>
+<summary><strong>pubcraft</strong> — 桌面排版（AlienTech，社区应用）</summary>
+
+- **版本**: 0.1.3
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 预编译 `.tar.gz`
+- **许可证**: MIT / Apache-2.0
+- **主页**: https://github.com/AlienTechSoftware/Pubcraft
+- **用法**: `nix run github:Biaogo/nixcraft#pubcraft`
+
+</details>
+
+### 其他
+
+<details>
+<summary><strong>clash-verge-rev</strong> — Clash Verge Rev — 基于 Tauri 的 Clash GUI（上游 `.deb`，仅 GUI）</summary>
+
+- **版本**: 2.6.0
+- **平台**: `x86_64-linux`, `aarch64-linux`
+- **来源**: 上游 `.deb`
+- **许可证**: GPL-3.0-only
+- **主页**: https://github.com/clash-verge-rev/clash-verge-rev
+- **用法**: `nix run github:Biaogo/nixcraft#clash-verge-rev`
+
+</details>
+
+<!-- END GENERATED PACKAGE DOCS -->
 
 除 `artcraft`、`notecraft`、`clash-verge-rev` 外，每个包通常同时提供 GUI 程序 `<名字>` 与命令行 / MCP 程序 `<名字>-cli`，以及上游打包好的 `.desktop`、图标、MIME、metainfo、man 手册与 shell 补全。`default` / `all` 是当前架构下全部可用包的合集。
 
@@ -108,10 +448,13 @@ nix.settings = {
 
 - 直接打包上游官方预编译 Linux `.tar.gz`（`clash-verge-rev` 为上游 `.deb`，由 `pkgs/mk-deb-bin.nix` 解包），通过 `autoPatchelfHook` 与 `autoAddDriverRunpath` 注入 ELF `RUNPATH`（含 `/run/opengl-driver/lib` 与 Wayland / X11 / Vulkan / GL / dbus / alsa / fontconfig），不通过 `LD_LIBRARY_PATH` 污染子进程；NixOS 请开启 `hardware.graphics.enable`
 - `clash-verge-rev` 的 `clash-verge-service` 服务安装脚本面向 systemd 发行版，在 NixOS 上建议使用内置的 sidecar 模式（无需 root 服务）
-- 新增一个应用只需在 `pkgs/sources.json` 增加 `repo` 与 `description`，再执行更新脚本即可
+- 新增一个应用只需在 `pkgs/sources.json` 增加 `repo`、`description`（以及可选的 `description_zh` / `description_en`），再执行更新脚本即可
+- 上面的「包含的软件包」区块由 [`scripts/generate-readme.py`](scripts/generate-readme.py) 从 `pkgs/sources.json` 生成（`<!-- BEGIN/END GENERATED PACKAGE DOCS -->` 之间），**不要手改**；CI 会在 `flake-check` 里跑 `--check`，更新脚本回写 `sources.json` 后也会自动重新生成并提交
 
 ```sh
 nix fmt                                  # nixfmt-tree
 python3 scripts/update-sources.py        # 检查并更新全部包到最新 Release
 python3 scripts/update-sources.py --package photocraft
+python3 scripts/generate-readme.py       # 重新生成 README 的包列表区块
+python3 scripts/generate-readme.py --check  # 校验 README 是否最新（CI 用）
 ```

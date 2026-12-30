@@ -116,6 +116,8 @@ jobs:
       - name: Apply bumped flake.lock
         if: needs.prepare.outputs.bump_nixpkgs == 'true'
         run: mv lock-node/flake.lock flake.lock
+      - name: Check README package docs are up to date
+        run: python3 scripts/generate-readme.py --check
       - run: nix flake check --no-build --all-systems
 
   build:
@@ -250,16 +252,19 @@ jobs:
         if: needs.prepare.outputs.bump_nixpkgs == 'true' && (needs.flake-check.result != 'success' || needs.build.result != 'success')
         run: echo "::warning::Skipped committing bumped nixpkgs flake.lock because flake-check or build did not succeed."
 
+      - name: Regenerate README package docs
+        run: python3 scripts/generate-readme.py
+
       - name: Commit and push
         run: |
           set -euo pipefail
-          if git diff --quiet -- flake.lock pkgs/sources.json; then
+          if git diff --quiet -- flake.lock pkgs/sources.json README.md README.en.md; then
             echo "no updates to commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add flake.lock pkgs/sources.json
+          git add flake.lock pkgs/sources.json README.md README.en.md
           git commit -m "chore: update package release pins and/or nixpkgs [skip ci]"
           git pull --rebase origin main
           git push origin HEAD:main

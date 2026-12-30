@@ -2,6 +2,8 @@
   "photocraft": {
     "repo": "storytold/photocraft",
     "description": "PhotoCraft — layered image editor",
+    "description_zh": "图层图像编辑",
+    "description_en": "Layered image editor",
     "version": "0.25.0",
     "tag": "v0.25.0",
     "platforms": {
@@ -18,6 +20,8 @@
   "pdfcraft": {
     "repo": "storytold/pdfcraft",
     "description": "PDFCraft — PDF editor",
+    "description_zh": "PDF 编辑",
+    "description_en": "PDF editor",
     "version": "0.23.2",
     "tag": "v0.23.2",
     "platforms": {
@@ -34,6 +38,8 @@
   "filmcraft": {
     "repo": "storytold/filmcraft",
     "description": "FilmCraft — video editor",
+    "description_zh": "视频编辑",
+    "description_en": "Video editor",
     "version": "0.21.1",
     "tag": "v0.21.1",
     "platforms": {
@@ -50,6 +56,8 @@
   "lightcraft": {
     "repo": "storytold/lightcraft",
     "description": "LightCraft — photo library and raw developer",
+    "description_zh": "相册与非破坏性 RAW 冲印",
+    "description_en": "Photo library and non-destructive raw developer",
     "version": "0.24.0",
     "tag": "v0.24.0",
     "platforms": {
@@ -66,6 +74,8 @@
   "wordcraft": {
     "repo": "storytold/wordcraft",
     "description": "WordCraft — word processor",
+    "description_zh": "文字处理",
+    "description_en": "Word processor",
     "version": "0.22.0",
     "tag": "v0.22.0",
     "platforms": {
@@ -82,6 +92,8 @@
   "vectorcraft": {
     "repo": "storytold/vectorcraft",
     "description": "VectorCraft — vector graphics editor",
+    "description_zh": "矢量图形",
+    "description_en": "Vector graphics",
     "version": "0.27.0",
     "tag": "v0.27.0",
     "platforms": {
@@ -98,6 +110,8 @@
   "effectcraft": {
     "repo": "storytold/effectcraft",
     "description": "EffectCraft — motion graphics / effects",
+    "description_zh": "动态图形 / 特效",
+    "description_en": "Motion graphics / effects",
     "version": "0.27.0",
     "tag": "v0.27.0",
     "platforms": {
@@ -114,6 +128,8 @@
   "gridcraft": {
     "repo": "storytold/gridcraft",
     "description": "GridCraft — spreadsheet",
+    "description_zh": "电子表格",
+    "description_en": "Spreadsheet",
     "version": "0.20.0",
     "tag": "v0.20.0",
     "platforms": {
@@ -130,6 +146,8 @@
   "cadcraft": {
     "repo": "storytold/cadcraft",
     "description": "CADCraft — CAD modeller",
+    "description_zh": "CAD 建模",
+    "description_en": "CAD modeller",
     "version": "0.22.1",
     "tag": "v0.22.1",
     "platforms": {
@@ -146,6 +164,8 @@
   "designcraft": {
     "repo": "storytold/designcraft",
     "description": "DesignCraft — graphic design tool",
+    "description_zh": "平面设计",
+    "description_en": "Graphic design",
     "version": "0.23.0",
     "tag": "v0.23.0",
     "platforms": {
@@ -162,6 +182,8 @@
   "deckcraft": {
     "repo": "storytold/deckcraft",
     "description": "DeckCraft — presentation editor",
+    "description_zh": "演示文稿",
+    "description_en": "Presentation editor",
     "version": "0.21.0",
     "tag": "v0.21.0",
     "platforms": {
@@ -178,6 +200,8 @@
   "soundcraft": {
     "repo": "storytold/soundcraft",
     "description": "SoundCraft — audio editor",
+    "description_zh": "音频编辑",
+    "description_en": "Audio editor",
     "version": "0.21.0",
     "tag": "v0.21.0",
     "platforms": {
@@ -194,6 +218,8 @@
   "figcraft": {
     "repo": "storytold/figcraft",
     "description": "FigCraft — UI/interface design tool",
+    "description_zh": "界面设计",
+    "description_en": "UI / interface design",
     "version": "0.21.0",
     "tag": "v0.21.0",
     "platforms": {
@@ -210,6 +236,8 @@
   "texturecraft": {
     "repo": "storytold/texturecraft",
     "description": "TextureCraft — 3D texture painting",
+    "description_zh": "3D 纹理绘制",
+    "description_en": "3D texture painting",
     "version": "0.7.4",
     "tag": "v0.7.4",
     "platforms": {
@@ -226,6 +254,8 @@
   "craft-anything": {
     "repo": "storytold/craft-anything",
     "description": "Craft Anything — understand software and craft your own",
+    "description_zh": "看懂软件，再做出自己的",
+    "description_en": "Understand software, then craft your own",
     "version": "0.7.0",
     "tag": "v0.7.0",
     "platforms": {
@@ -242,6 +272,8 @@
   "anicraft": {
     "repo": "storytold/anicraft",
     "description": "AniCraft — 2D vector animation editor",
+    "description_zh": "2D 矢量动画编辑",
+    "description_en": "2D vector animation editor",
     "version": "0.3.0",
     "tag": "v0.3.0",
     "platforms": {
@@ -258,6 +290,8 @@
   "materialcraft": {
     "repo": "storytold/materialcraft",
     "description": "MaterialCraft — node-based procedural material designer",
+    "description_zh": "节点式程序化材质设计",
+    "description_en": "Node-based procedural material designer",
     "version": "0.5.0",
     "tag": "v0.5.0",
     "platforms": {
@@ -274,6 +308,8 @@
   "fontcraft": {
     "repo": "storytold/fontcraft",
     "description": "FontCraft — cross-platform font manager",
+    "description_zh": "字体管理",
+    "description_en": "Font manager",
     "version": "0.2.0",
     "tag": "v0.2.0",
     "platforms": {
@@ -290,6 +326,8 @@
   "stencilcraft": {
     "repo": "storytold/stencilcraft",
     "description": "StencilCraft — stencil / cutting prep tool (early development)",
+    "description_zh": "切割 / 模板排版工具（早期开发）",
+    "description_en": "Stencil / cutting prep tool (early development)",
     "version": "0.1.1",
     "tag": "v0.1.1",
     "platforms": {
@@ -306,6 +344,8 @@
   "solidcraft": {
     "repo": "tangency-labs/solidcraft",
     "description": "SolidCraft — parametric 3D CAD",
+    "description_zh": "参数化 3D CAD（Tangency Labs，社区应用）",
+    "description_en": "Parametric 3D CAD (Tangency Labs, community app)",
     "version": "0.77.0",
     "tag": "v0.77.0",
     "platforms": {
@@ -322,6 +362,8 @@
   "fieldcraft": {
     "repo": "tangency-labs/fieldcraft",
     "description": "FieldCraft — structural, thermal, and fluid simulation modeler",
+    "description_zh": "结构 / 热 / 流体仿真建模（Tangency Labs，社区应用）",
+    "description_en": "Structural, thermal, and fluid simulation modeler (Tangency Labs, community app)",
     "version": "0.11.0",
     "tag": "v0.11.0",
     "platforms": {
@@ -334,6 +376,8 @@
   "pcbcraft": {
     "repo": "tangency-labs/pcbcraft",
     "description": "PCBCraft — electronics / PCB design",
+    "description_zh": "电子 / PCB 设计（Tangency Labs，社区应用）",
+    "description_en": "Electronics / PCB design (Tangency Labs, community app)",
     "version": "0.4.0",
     "tag": "v0.4.0",
     "platforms": {
@@ -346,6 +390,8 @@
   "mailcraft": {
     "repo": "UCSLabs/mailcraft",
     "description": "MailCraft — mail, calendar, and contacts client",
+    "description_zh": "邮件 / 日历 / 联系人（UCS Labs，社区应用）",
+    "description_en": "Mail, calendar, and contacts client (UCS Labs, community app)",
     "homepage": "https://mailcraft.work",
     "version": "0.19.0",
     "tag": "v0.19.0",
@@ -363,6 +409,8 @@
   "notecraft": {
     "repo": "AlienTechSoftware/notecraft",
     "description": "NoteCraft — notes, notebooks, and canvas pages",
+    "description_zh": "笔记与画布（AlienTech，社区应用，仅 GUI）",
+    "description_en": "Notes, notebooks, and canvas pages (AlienTech, community app, GUI only)",
     "version": "0.0.45",
     "tag": "v0.0.45",
     "platforms": {
@@ -379,6 +427,8 @@
   "projectcraft": {
     "repo": "UCSLabs/projectcraft",
     "description": "ProjectCraft — project scheduling (Microsoft Project-style)",
+    "description_zh": "项目排期（UCS Labs，社区应用）",
+    "description_en": "Project scheduling (UCS Labs, community app)",
     "version": "0.1.0",
     "tag": "v0.1.0",
     "platforms": {
@@ -395,6 +445,8 @@
   "paramaxis": {
     "repo": "UCSLabs/paramaxis",
     "description": "Paramaxis — parametric BIM authoring tool (with MCP)",
+    "description_zh": "参数化 BIM 建模，带 MCP（UCS Labs，社区应用）",
+    "description_en": "Parametric BIM authoring with MCP (UCS Labs, community app)",
     "version": "0.1.2",
     "tag": "v0.1.2",
     "platforms": {
@@ -411,6 +463,8 @@
   "pubcraft": {
     "repo": "AlienTechSoftware/Pubcraft",
     "description": "PubCraft — desktop publishing",
+    "description_zh": "桌面排版（AlienTech，社区应用）",
+    "description_en": "Desktop publishing (AlienTech, community app)",
     "version": "0.1.3",
     "tag": "v0.1.3",
     "platforms": {
@@ -427,6 +481,8 @@
   "veil": {
     "repo": "UCSLabs/veil",
     "description": "Veil — end-to-end encrypted peer-to-peer video calls",
+    "description_zh": "端到端加密视频通话（UCS Labs，社区应用）",
+    "description_en": "End-to-end encrypted peer-to-peer video calls (UCS Labs, community app)",
     "version": "0.1.20",
     "tag": "v0.1.20",
     "platforms": {
@@ -440,6 +496,8 @@
     "repo": "storytold/artcraft",
     "kind": "artcraft",
     "description": "IDE for interactive AI image and video creation",
+    "description_zh": "AI 图像与视频创作 IDE（Tauri + WebKitGTK，仅 GUI）",
+    "description_en": "IDE for interactive AI image and video creation (Tauri + WebKitGTK, GUI only)",
     "homepage": "https://getartcraft.com",
     "license": "mit",
     "version": "0.41.1",
@@ -459,6 +517,8 @@
     "repo": "clash-verge-rev/clash-verge-rev",
     "kind": "deb",
     "description": "Clash Verge Rev — Clash GUI based on Tauri",
+    "description_zh": "Clash Verge Rev — 基于 Tauri 的 Clash GUI（上游 `.deb`，仅 GUI）",
+    "description_en": "Clash Verge Rev — Clash GUI based on Tauri (upstream `.deb`, GUI only)",
     "homepage": "https://github.com/clash-verge-rev/clash-verge-rev",
     "license": "gpl3",
     "mainProgram": "clash-verge",
