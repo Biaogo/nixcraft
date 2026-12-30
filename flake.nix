@@ -65,9 +65,11 @@
     in
     {
       overlays.default =
-        final: _prev:
+        _final: prev:
         let
-          p = mkAll final;
+          # Built from `prev`: `mkAll final` reads final.stdenv.hostPlatform.system,
+          # which recurses into this overlay's own evaluation (infinite recursion).
+          p = mkAll prev;
         in
         removeAttrs p [ "all" ] // { nixcraft-all = p.all; };
 
