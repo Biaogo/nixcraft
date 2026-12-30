@@ -192,7 +192,7 @@
 <details>
 <summary><strong>anicraft</strong> — 2D 矢量动画编辑</summary>
 
-- **版本**: 0.3.0
+- **版本**: 0.4.0
 - **平台**: `x86_64-linux`, `aarch64-linux`
 - **来源**: 预编译 `.tar.gz`
 - **许可证**: MIT / Apache-2.0
@@ -254,7 +254,7 @@
 <details>
 <summary><strong>solidcraft</strong> — 参数化 3D CAD（Tangency Labs，社区应用）</summary>
 
-- **版本**: 0.77.0
+- **版本**: 0.78.0
 - **平台**: `x86_64-linux`, `aarch64-linux`
 - **来源**: 预编译 `.tar.gz`
 - **许可证**: MIT / Apache-2.0

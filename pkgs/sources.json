@@ -274,16 +274,16 @@
     "description": "AniCraft — 2D vector animation editor",
     "description_zh": "2D 矢量动画编辑",
     "description_en": "2D vector animation editor",
-    "version": "0.3.0",
-    "tag": "v0.3.0",
+    "version": "0.4.0",
+    "tag": "v0.4.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.tar.gz",
-        "hash": "sha256-yDt4wSk783kgrv6L3KREPPHVP+xFBJmHL8f+UkPrEU0="
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.4.0/anicraft-0.4.0-linux-x86_64.tar.gz",
+        "hash": "sha256-alLc6mxCToM1jl0RbR96ir+qjgoQNV3TbkePl/xITyk="
       },
       "aarch64-linux": {
-        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.tar.gz",
-        "hash": "sha256-MkS9iyb/2WYCVZUkqfOgaHd6D0Ic6HDVxX3VeKbTDoI="
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.4.0/anicraft-0.4.0-linux-aarch64.tar.gz",
+        "hash": "sha256-DePICxBUZkgE3CaPwt8rxM8W7DZx62BmicWGWq0sz20="
       }
     }
   },
@@ -346,16 +346,16 @@
     "description": "SolidCraft — parametric 3D CAD",
     "description_zh": "参数化 3D CAD（Tangency Labs，社区应用）",
     "description_en": "Parametric 3D CAD (Tangency Labs, community app)",
-    "version": "0.77.0",
-    "tag": "v0.77.0",
+    "version": "0.78.0",
+    "tag": "v0.78.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.77.0/solidcraft-0.77.0-linux-x86_64.tar.gz",
-        "hash": "sha256-7JaA6zqinywE19kOi4gpAbohp3sCYQGr8oA7+dlHfDA="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.78.0/solidcraft-0.78.0-linux-x86_64.tar.gz",
+        "hash": "sha256-De0fFk6dOonce819oNwJvX2UEJQNdaV+H3PzVdjTR3w="
       },
       "aarch64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.77.0/solidcraft-0.77.0-linux-aarch64.tar.gz",
-        "hash": "sha256-sD9Xa22EDb8lsfT0lwd5dREM9LSne6eEBfXrX+brb6k="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.78.0/solidcraft-0.78.0-linux-aarch64.tar.gz",
+        "hash": "sha256-hD1DYC+zf1fJvtLJnDAfusAI+IwDeoD8Etlvn+vsXD8="
       }
     }
   },

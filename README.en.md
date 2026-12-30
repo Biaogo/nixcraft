@@ -192,7 +192,7 @@ Nix flake packaging the Craft desktop apps from their **official prebuilt Linux 
 <details>
 <summary><strong>anicraft</strong> — 2D vector animation editor</summary>
 
-- **Version**: 0.3.0
+- **Version**: 0.4.0
 - **Platforms**: `x86_64-linux`, `aarch64-linux`
 - **Source**: prebuilt `.tar.gz`
 - **License**: MIT / Apache-2.0
@@ -254,7 +254,7 @@ Nix flake packaging the Craft desktop apps from their **official prebuilt Linux 
 <details>
 <summary><strong>solidcraft</strong> — Parametric 3D CAD (Tangency Labs, community app)</summary>
 
-- **Version**: 0.77.0
+- **Version**: 0.78.0
 - **Platforms**: `x86_64-linux`, `aarch64-linux`
 - **Source**: prebuilt `.tar.gz`
 - **License**: MIT / Apache-2.0
