@@ -35,6 +35,18 @@ ARCH_MAP = (
     ("aarch64-linux", "aarch64"),
 )
 
+# Alternative asset names used by some upstreams for the same arch.
+ARCH_ALIASES = {
+    "x86_64": ("x86_64", "x64", "amd64"),
+    "aarch64": ("aarch64", "arm64"),
+}
+
+# Debian architecture names used by .deb releases.
+DEB_ARCH_MAP = (
+    ("x86_64-linux", "amd64"),
+    ("aarch64-linux", "arm64"),
+)
+
 SHA256_LINE_RE = re.compile(r"^([0-9a-fA-F]{64})\s+\*?(.+?)\s*$")
 
 
@@ -85,22 +97,37 @@ def parse_version(pkg: str, tag: str) -> str:
     return v
 
 
-def select_tarball(pkg: str, version: str, arch: str, assets: list[dict]) -> dict | None:
-    exact = f"{pkg}-{version}-linux-{arch}.tar.gz"
-    for asset in assets:
-        if asset.get("name") == exact:
-            return asset
+def arch_aliases(arch: str) -> tuple[str, ...]:
+    # Upstream naming variants for the same architecture (e.g. veil ships -linux-x64).
+    return ARCH_ALIASES.get(arch, (arch,))
 
-    # Fallback: match <pkg>-...-linux-<arch>.tar.gz but exclude -cli- and -server- tarballs.
-    pat = re.compile(rf"^{re.escape(pkg)}-(?!cli-|server-).*-linux-{re.escape(arch)}\.tar\.gz$")
-    matches = [a for a in assets if pat.match(a.get("name", ""))]
+
+def select_tarball(pkg: str, version: str, arch: str, assets: list[dict]) -> dict | None:
+    for alias in arch_aliases(arch):
+        exact = f"{pkg}-{version}-linux-{alias}.tar.gz"
+        for asset in assets:
+            if asset.get("name") == exact:
+                return asset
+
+        # Fallback: match <pkg>-...-linux-<arch>.tar.gz but exclude -cli- and -server- tarballs.
+        pat = re.compile(rf"^{re.escape(pkg)}-(?!cli-|server-).*-linux-{re.escape(alias)}\.tar\.gz$")
+        matches = [a for a in assets if pat.match(a.get("name", ""))]
+        if len(matches) == 1:
+            return matches[0]
+        # Secondary fallback: unversioned <pkg>-linux-<arch>.tar.gz
+        plain = f"{pkg}-linux-{alias}.tar.gz"
+        for asset in assets:
+            if asset.get("name") == plain:
+                return asset
+    return None
+
+
+def select_deb(version: str, arch: str, assets: list[dict]) -> dict | None:
+    # Match <anything>_<version>_<debarch>.deb, e.g. Clash.Verge_2.6.0_amd64.deb.
+    pat = re.compile(rf"_{re.escape(version)}_{re.escape(arch)}\.deb$")
+    matches = [a for a in assets if pat.search(a.get("name", ""))]
     if len(matches) == 1:
         return matches[0]
-    # Secondary fallback: unversioned <pkg>-linux-<arch>.tar.gz
-    plain = f"{pkg}-linux-{arch}.tar.gz"
-    for asset in assets:
-        if asset.get("name") == plain:
-            return asset
     return None
 
 
@@ -153,14 +180,21 @@ def update_package(pkg: str, entry: dict, *, force: bool = False) -> tuple[dict,
 
     assets = release.get("assets") or []
     selected: dict[str, dict] = {}
-    for nix_sys, arch in ARCH_MAP:
-        asset = select_tarball(pkg, version, arch, assets)
-        if asset is not None:
-            selected[nix_sys] = asset
+    if entry.get("kind") == "deb":
+        for nix_sys, arch in DEB_ARCH_MAP:
+            asset = select_deb(version, arch, assets)
+            if asset is not None:
+                selected[nix_sys] = asset
+    else:
+        for nix_sys, arch in ARCH_MAP:
+            asset = select_tarball(pkg, version, arch, assets)
+            if asset is not None:
+                selected[nix_sys] = asset
 
     if not selected:
         names = [a.get("name") for a in assets]
-        raise RuntimeError(f"{repo}@{tag}: no Linux .tar.gz release assets found (saw {names[:10]})")
+        kind = "Linux .deb" if entry.get("kind") == "deb" else "Linux .tar.gz"
+        raise RuntimeError(f"{repo}@{tag}: no {kind} release assets found (saw {names[:10]})")
 
     needs_sums = any(
         not (isinstance(a.get("digest"), str) and a["digest"].startswith("sha256:"))

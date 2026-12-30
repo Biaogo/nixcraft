@@ -24,6 +24,7 @@
           system = pkgs.stdenv.hostPlatform.system;
           mkCraftBin = pkgs.callPackage ./pkgs/mk-craft-bin.nix { };
           mkArtcraftBin = pkgs.callPackage ./pkgs/mk-artcraft-bin.nix { };
+          mkDebBin = pkgs.callPackage ./pkgs/mk-deb-bin.nix { };
 
           available = lib.filterAttrs (_: spec: (spec.platforms or { }) ? ${system}) sources;
 
@@ -31,7 +32,13 @@
             name: spec:
             let
               plat = spec.platforms.${system};
-              builder = if (spec.kind or "craft") == "artcraft" then mkArtcraftBin else mkCraftBin;
+              builder =
+                if (spec.kind or "craft") == "artcraft" then
+                  mkArtcraftBin
+                else if (spec.kind or "craft") == "deb" then
+                  mkDebBin
+                else
+                  mkCraftBin;
               args = {
                 pname = name;
                 inherit (spec) repo version description;

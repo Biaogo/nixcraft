@@ -14,6 +14,10 @@ on:
         description: "更新 nixpkgs 并重建全部包 / Bump nixpkgs and rebuild all packages"
         type: boolean
         default: false
+      package:
+        description: "只构建指定包（留空 = 全部）/ Build only this package (empty = all)"
+        type: string
+        default: ""
   schedule:
     # Mon–Sat 00:00 Asia/Shanghai (= Sun–Fri 16:00 UTC): track new app Releases.
     - cron: "0 16 * * 0-5"
@@ -38,17 +42,34 @@ jobs:
 
       - id: matrix
         name: Read package matrix from pkgs/sources.json
+        env:
+          PACKAGE: ${{ inputs.package }}
         run: |
-          packages=$(jq -c 'keys' pkgs/sources.json)
+          set -euo pipefail
+          if [ -n "${PACKAGE:-}" ]; then
+            if ! jq -e --arg p "$PACKAGE" 'has($p)' pkgs/sources.json >/dev/null; then
+              echo "::error::unknown package: ${PACKAGE}"
+              exit 1
+            fi
+            packages=$(jq -c --arg p "$PACKAGE" '[$p]' pkgs/sources.json)
+          else
+            packages=$(jq -c 'keys' pkgs/sources.json)
+          fi
           echo "packages=${packages}" >> "$GITHUB_OUTPUT"
           echo "Matrix: ${packages}"
 
       - id: decide
         name: Decide whether to bump nixpkgs
+        env:
+          PACKAGE: ${{ inputs.package }}
         run: |
           set -euo pipefail
           bump=false
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 16 * * 6" ]; then
+          if [ -n "${PACKAGE:-}" ]; then
+            # A single-package run does not verify every package, so it must not
+            # commit a bumped nixpkgs flake.lock.
+            echo "single-package dispatch → no nixpkgs bump"
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 16 * * 6" ]; then
             bump=true
             echo "weekly schedule → bump nixpkgs"
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.bump_nixpkgs }}" = "true" ]; then
