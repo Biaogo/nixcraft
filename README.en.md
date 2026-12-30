@@ -416,6 +416,23 @@ inputs.nixcraft = {
 
 You can also use `inputs.nixcraft.packages.${system}.photocraft` without an overlay.
 
+### NixOS module for Clash Verge Rev
+
+`nixosModules.clash-verge-rev` provides a declarative `clash-verge-service` privileged daemon (replacing the `programs.clash-verge` module removed from nixpkgs):
+
+```nix
+# in flake.nix inputs:
+#   nixcraft.url = "github:Biaogo/nixcraft";
+
+# In a NixOS module:
+{
+  imports = [ inputs.nixcraft.nixosModules.clash-verge-rev ];
+  programs.clash-verge-rev.enable = true;
+}
+```
+
+Optional: `serviceMode` (default `true`, required for TUN), `serviceGroup` (default `wheel`), `tunMode` (capabilities on the GUI for sidecar mode), `autoStart`. At system activation the module stages the bundled `verge-mihomo` cores into `/var/lib/clash-verge-service/cores/` (root-owned, 0550) so the GUI can talk to the service without its pkexec installer, and repairs the state directory to root:root 0700.
+
 ## Cachix binary cache
 
 CI pushes **final package outputs** (not build-time dependencies) to the public [biaogo](https://app.cachix.org/cache/biaogo) cache. Add this to your Nix / NixOS config:

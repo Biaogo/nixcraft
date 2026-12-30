@@ -416,6 +416,23 @@ inputs.nixcraft = {
 
 也可以直接使用 `inputs.nixcraft.packages.${system}.photocraft`，不必挂 overlay。
 
+### Clash Verge Rev 的 NixOS 模块
+
+`nixosModules.clash-verge-rev` 提供声明式的 `clash-verge-service` 特权守护进程（替代已从 nixpkgs 移除的 `programs.clash-verge`）：
+
+```nix
+# flake.nix inputs 中：
+#   nixcraft.url = "github:Biaogo/nixcraft";
+
+# In a NixOS module:
+{
+  imports = [ inputs.nixcraft.nixosModules.clash-verge-rev ];
+  programs.clash-verge-rev.enable = true;
+}
+```
+
+可选：`serviceMode`（默认 `true`，TUN 必需）、`serviceGroup`（默认 `wheel`）、`tunMode`（给 GUI 挂 capabilities，sidecar 模式用）、`autoStart`。模块会在系统激活时把包里的 `verge-mihomo` 核心装进 `/var/lib/clash-verge-service/cores/`（root 所有，0550），这样 GUI 不需要 pkexec 安装器也能直接连上服务；state 目录同时会被修正为 root:root 0700。
+
 ## Cachix 二进制缓存
 
 CI 会把成功构建的**最终输出**推到公开缓存 [biaogo](https://app.cachix.org/cache/biaogo)（不推构建时依赖）。在 Nix / NixOS 配置中加入：

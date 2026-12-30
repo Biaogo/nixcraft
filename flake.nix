@@ -100,6 +100,8 @@
           )
       );
 
+      nixosModules.clash-verge-rev = import ./module.nix self;
+
       formatter = forAllSystems (pkgs: pkgs.nixfmt-tree);
     };
 }
