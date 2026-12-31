@@ -386,6 +386,7 @@ Nix flake packaging the Craft desktop apps from their **official prebuilt Linux 
 - **License**: MIT
 - **Homepage**: https://github.com/Niko1221/Strata
 - **Usage**: `nix run github:Biaogo/nixcraft#strata`
+- **Self-managed data**: the engine / models / config live in `~/.local/share/strata`, not in the Nix store. Update through this flake, not the in-app updater.
 
 </details>
 

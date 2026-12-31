@@ -386,6 +386,7 @@
 - **许可证**: MIT
 - **主页**: https://github.com/Niko1221/Strata
 - **用法**: `nix run github:Biaogo/nixcraft#strata`
+- **数据自管**: 引擎 / 模型 / 配置存放在 `~/.local/share/strata`，不进入 Nix store。请通过 flake 更新本包，不要使用应用内更新。
 
 </details>
 

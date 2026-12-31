@@ -85,6 +85,20 @@ def license_label(entry: dict) -> str:
     return LICENSE_NAMES.get(entry.get("license", default), entry.get("license", default))
 
 
+# Formats that keep runtime data outside the Nix store; the note is emitted
+# for every package whose `format` is listed here.
+SELF_MANAGED_NOTE = {
+    "zh": "**数据自管**: 引擎 / 模型 / 配置存放在 `~/.local/share/{name}`，不进入 Nix store。请通过 flake 更新本包，不要使用应用内更新。",
+    "en": "**Self-managed data**: the engine / models / config live in `~/.local/share/{name}`, not in the Nix store. Update through this flake, not the in-app updater.",
+}
+
+
+def data_note(name: str, entry: dict, lang: str) -> str | None:
+    if entry.get("format") == "appimage":
+        return SELF_MANAGED_NOTE[lang].format(name=name)
+    return None
+
+
 def display_description(name: str, entry: dict, lang: str) -> str:
     desc = entry.get(f"description_{lang}") or entry.get("description", "")
     # The base description is "<Name> — <text>"; drop the redundant "<Name> — ".
@@ -114,6 +128,7 @@ def package_doc(name: str, entry: dict, lang: str) -> str:
         f"- **{labels['license']}**: {license_label(entry)}",
         f"- **{labels['homepage']}**: {homepage}",
         f"- **{labels['usage']}**: `nix run github:Biaogo/nixcraft#{name}`",
+        *( [f"- {note}"] if (note := data_note(name, entry, lang)) else [] ),
         "",
         "</details>",
         "",
