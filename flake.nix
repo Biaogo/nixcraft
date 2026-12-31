@@ -25,6 +25,7 @@
           mkCraftBin = pkgs.callPackage ./pkgs/mk-craft-bin.nix { };
           mkArtcraftBin = pkgs.callPackage ./pkgs/mk-artcraft-bin.nix { };
           mkDebBin = pkgs.callPackage ./pkgs/mk-deb-bin.nix { };
+          mkAppImageBin = pkgs.callPackage ./pkgs/mk-appimage-bin.nix { };
 
           available = lib.filterAttrs (_: spec: (spec.platforms or { }) ? ${system}) sources;
 
@@ -37,6 +38,8 @@
                   mkArtcraftBin
                 else if (spec.format or "tarball") == "deb" then
                   mkDebBin
+                else if (spec.format or "tarball") == "appimage" then
+                  mkAppImageBin
                 else
                   mkCraftBin;
               args = {
