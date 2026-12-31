@@ -69,17 +69,19 @@ LICENSE_NAMES = {
 
 
 def source_label(entry: dict, lang: str) -> str:
-    kind = entry.get("kind", "craft")
-    if kind == "deb":
+    fmt = entry.get("format", "tarball")
+    if fmt == "deb":
         return "上游 `.deb`" if lang == "zh" else "upstream `.deb`"
-    if kind == "artcraft":
+    if fmt == "appimage":
+        return "上游 `.AppImage`" if lang == "zh" else "upstream `.AppImage`"
+    if fmt == "artcraft":
         return "预编译 `.tar.gz`（Tauri）" if lang == "zh" else "prebuilt `.tar.gz` (Tauri)"
     return "预编译 `.tar.gz`" if lang == "zh" else "prebuilt `.tar.gz`"
 
 
 def license_label(entry: dict) -> str:
-    kind = entry.get("kind", "craft")
-    default = {"deb": "gpl3", "artcraft": "mit"}.get(kind, "mit-asl20")
+    fmt = entry.get("format", "tarball")
+    default = {"deb": "gpl3", "artcraft": "mit"}.get(fmt, "mit-asl20")
     return LICENSE_NAMES.get(entry.get("license", default), entry.get("license", default))
 
 

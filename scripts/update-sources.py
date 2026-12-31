@@ -131,15 +131,19 @@ def select_deb(version: str, arch: str, assets: list[dict]) -> dict | None:
     return None
 
 
-def select_appimage(pkg: str, version: str, arch: str, assets: list[dict]) -> dict | None:
-    # Strata ships only an AppImage on Linux; match the exact per-arch asset.
-    # Case-insensitive on the app name because the asset is "Strata-..." while
-    # the package key is "strata".
+def select_appimage(app: str, version: str, arch: str, assets: list[dict]) -> dict | None:
+    # Upstream ships one app-named AppImage per arch, e.g.
+    # Strata-0.2.47-linux-x86_64.AppImage. Match the exact literal name,
+    # case-sensitively and anchored at both ends, so the sibling
+    # Strata-0.2.47-linux-x86_64.AppImage.sig is never picked up and a
+    # case variant can never be silently accepted. `app` is the repo name
+    # (its capitalization matches the asset), not the lowercase package key.
     for alias in arch_aliases(arch):
-        exact = f"{pkg}-{version}-linux-{alias}.AppImage".lower()
-        for asset in assets:
-            if asset.get("name", "").lower() == exact:
-                return asset
+        exact = f"{app}-{version}-linux-{alias}.AppImage"
+        pat = re.compile(rf"^{re.escape(exact)}$")
+        matches = [a for a in assets if pat.match(a.get("name", ""))]
+        if len(matches) == 1:
+            return matches[0]
     return None
 
 
@@ -191,29 +195,37 @@ def update_package(pkg: str, entry: dict, *, force: bool = False) -> tuple[dict,
         return entry, False, f"up to date ({tag})"
 
     assets = release.get("assets") or []
+    # Dispatch on the explicit `format` field; absent means the default
+    # prebuilt tarball so existing entries need no change. Never probe the
+    # asset list to guess the format.
+    fmt = entry.get("format", "tarball")
     selected: dict[str, dict] = {}
-    if entry.get("kind") == "deb":
+    if fmt == "deb":
         for nix_sys, arch in DEB_ARCH_MAP:
             asset = select_deb(version, arch, assets)
             if asset is not None:
                 selected[nix_sys] = asset
-    elif entry.get("kind") == "appimage":
+    elif fmt == "appimage":
+        app = repo.split("/", 1)[-1]
         for nix_sys, arch in ARCH_MAP:
-            asset = select_appimage(pkg, version, arch, assets)
+            asset = select_appimage(app, version, arch, assets)
             if asset is not None:
                 selected[nix_sys] = asset
-    else:
+    elif fmt == "tarball":
         for nix_sys, arch in ARCH_MAP:
             asset = select_tarball(pkg, version, arch, assets)
             if asset is not None:
                 selected[nix_sys] = asset
+    else:
+        raise RuntimeError(f"{repo}: unsupported format {fmt!r}")
 
     if not selected:
         names = [a.get("name") for a in assets]
         kind = {
             "deb": "Linux .deb",
             "appimage": "Linux .AppImage",
-        }.get(entry.get("kind"), "Linux .tar.gz")
+            "tarball": "Linux .tar.gz",
+        }.get(fmt, fmt)
         raise RuntimeError(f"{repo}@{tag}: no {kind} release assets found (saw {names[:10]})")
 
     needs_sums = any(

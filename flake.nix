@@ -33,9 +33,9 @@
             let
               plat = spec.platforms.${system};
               builder =
-                if (spec.kind or "craft") == "artcraft" then
+                if (spec.format or "tarball") == "artcraft" then
                   mkArtcraftBin
-                else if (spec.kind or "craft") == "deb" then
+                else if (spec.format or "tarball") == "deb" then
                   mkDebBin
                 else
                   mkCraftBin;

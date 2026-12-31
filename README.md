@@ -377,6 +377,18 @@
 
 </details>
 
+<details>
+<summary><strong>strata</strong> — 本地 AI 客户端（上游 AppImage，仅 x86_64-linux）</summary>
+
+- **版本**: 0.2.47
+- **平台**: `x86_64-linux`
+- **来源**: 上游 `.AppImage`
+- **许可证**: MIT
+- **主页**: https://github.com/Niko1221/Strata
+- **用法**: `nix run github:Biaogo/nixcraft#strata`
+
+</details>
+
 <!-- END GENERATED PACKAGE DOCS -->
 
 除 `artcraft`、`notecraft`、`clash-verge-rev` 外，每个包通常同时提供 GUI 程序 `<名字>` 与命令行 / MCP 程序 `<名字>-cli`，以及上游打包好的 `.desktop`、图标、MIME、metainfo、man 手册与 shell 补全。`default` / `all` 是当前架构下全部可用包的合集。

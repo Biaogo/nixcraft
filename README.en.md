@@ -377,6 +377,18 @@ Nix flake packaging the Craft desktop apps from their **official prebuilt Linux 
 
 </details>
 
+<details>
+<summary><strong>strata</strong> — local AI client (upstream AppImage, x86_64-linux only)</summary>
+
+- **Version**: 0.2.47
+- **Platforms**: `x86_64-linux`
+- **Source**: upstream `.AppImage`
+- **License**: MIT
+- **Homepage**: https://github.com/Niko1221/Strata
+- **Usage**: `nix run github:Biaogo/nixcraft#strata`
+
+</details>
+
 <!-- END GENERATED PACKAGE DOCS -->
 
 Except `artcraft`, `notecraft`, and `clash-verge-rev`, each package usually ships a GUI binary (`<name>`) and a CLI / MCP binary (`<name>-cli`), along with upstream `.desktop` entries, icons, MIME definitions, metainfo, man pages, and shell completions. `default` / `all` is a `symlinkJoin` of every package available for the target platform.
