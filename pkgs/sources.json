@@ -256,16 +256,16 @@
     "description": "Craft Anything — understand software and craft your own",
     "description_zh": "看懂软件，再做出自己的",
     "description_en": "Understand software, then craft your own",
-    "version": "0.7.0",
-    "tag": "v0.7.0",
+    "version": "0.8.0",
+    "tag": "v0.8.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-x86_64.tar.gz",
-        "hash": "sha256-hB6ZZxZt+DQT8DZCw2dxb9Pw8BddWz3IYX1eeVArnfU="
+        "url": "https://github.com/storytold/craft-anything/releases/download/v0.8.0/craft-anything-0.8.0-linux-x86_64.tar.gz",
+        "hash": "sha256-iN7o537MVyg8ohj8Kud6dAxFF/YmnuYPVmQyA41+/pk="
       },
       "aarch64-linux": {
-        "url": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-aarch64.tar.gz",
-        "hash": "sha256-ZXjpKgdJ3e8oqX6sk/elLXPoWZkys0ycCgsMkaPQxqk="
+        "url": "https://github.com/storytold/craft-anything/releases/download/v0.8.0/craft-anything-0.8.0-linux-aarch64.tar.gz",
+        "hash": "sha256-RomQgzMBGaqVT4vVyAu8fi6jyC4eZk/1tno1XWyiRaI="
       }
     }
   },
@@ -346,16 +346,16 @@
     "description": "SolidCraft — parametric 3D CAD",
     "description_zh": "参数化 3D CAD（Tangency Labs，社区应用）",
     "description_en": "Parametric 3D CAD (Tangency Labs, community app)",
-    "version": "0.78.0",
-    "tag": "v0.78.0",
+    "version": "0.79.0",
+    "tag": "v0.79.0",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.78.0/solidcraft-0.78.0-linux-x86_64.tar.gz",
-        "hash": "sha256-De0fFk6dOonce819oNwJvX2UEJQNdaV+H3PzVdjTR3w="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.79.0/solidcraft-0.79.0-linux-x86_64.tar.gz",
+        "hash": "sha256-oIiIqkgdxk5EHlhlLx6LNWflLZv7M5SLs12n5+guNzE="
       },
       "aarch64-linux": {
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.78.0/solidcraft-0.78.0-linux-aarch64.tar.gz",
-        "hash": "sha256-hD1DYC+zf1fJvtLJnDAfusAI+IwDeoD8Etlvn+vsXD8="
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.79.0/solidcraft-0.79.0-linux-aarch64.tar.gz",
+        "hash": "sha256-dWu2kpspS2tpZEJT0cDPrFHTOccQqtUMekswJNjBdCs="
       }
     }
   },
@@ -411,16 +411,16 @@
     "description": "NoteCraft — notes, notebooks, and canvas pages",
     "description_zh": "笔记与画布（AlienTech，社区应用，仅 GUI）",
     "description_en": "Notes, notebooks, and canvas pages (AlienTech, community app, GUI only)",
-    "version": "0.0.45",
-    "tag": "v0.0.45",
+    "version": "0.0.46",
+    "tag": "v0.0.46",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.45/notecraft-0.0.45-linux-x86_64.tar.gz",
-        "hash": "sha256-F3sC3csJ6q5boB3F0J/vs6r/6mFI+SWXOFqMuGezYcM="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.46/notecraft-0.0.46-linux-x86_64.tar.gz",
+        "hash": "sha256-amriieON9yl1gl5b+RuLZtwpgSHf+cz4IoB998kksNI="
       },
       "aarch64-linux": {
-        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.45/notecraft-0.0.45-linux-aarch64.tar.gz",
-        "hash": "sha256-S2L6aTuBhPMa+PHDJ8dB39PDna0Hybjkx9/FimGKDSs="
+        "url": "https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.46/notecraft-0.0.46-linux-aarch64.tar.gz",
+        "hash": "sha256-V5ixC7zs8RYdBCFEDrOpYm0Ts+Nxnd+2RTVOAOtgras="
       }
     }
   },
@@ -543,12 +543,12 @@
     "homepage": "https://github.com/Niko1221/Strata",
     "license": "mit",
     "mainProgram": "strata-desktop",
-    "version": "0.2.47",
-    "tag": "v0.2.47",
+    "version": "0.2.48",
+    "tag": "v0.2.48",
     "platforms": {
       "x86_64-linux": {
-        "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.47/Strata-0.2.47-linux-x86_64.AppImage",
-        "hash": "sha256-UemT7F9QWi2uuioB1tn834TzgZFS/h4J240TsDK3khg="
+        "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.48/Strata-0.2.48-linux-x86_64.AppImage",
+        "hash": "sha256-Kk5TZvP9/rxPBAMF/uzikp3QW/czLnNr8EwM0PWu+u0="
       }
     },
     "format": "appimage"
