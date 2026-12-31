@@ -131,6 +131,18 @@ def select_deb(version: str, arch: str, assets: list[dict]) -> dict | None:
     return None
 
 
+def select_appimage(pkg: str, version: str, arch: str, assets: list[dict]) -> dict | None:
+    # Strata ships only an AppImage on Linux; match the exact per-arch asset.
+    # Case-insensitive on the app name because the asset is "Strata-..." while
+    # the package key is "strata".
+    for alias in arch_aliases(arch):
+        exact = f"{pkg}-{version}-linux-{alias}.AppImage".lower()
+        for asset in assets:
+            if asset.get("name", "").lower() == exact:
+                return asset
+    return None
+
+
 def load_sha256sums(assets: list[dict]) -> dict[str, str]:
     sums: dict[str, str] = {}
     for asset in assets:
@@ -185,6 +197,11 @@ def update_package(pkg: str, entry: dict, *, force: bool = False) -> tuple[dict,
             asset = select_deb(version, arch, assets)
             if asset is not None:
                 selected[nix_sys] = asset
+    elif entry.get("kind") == "appimage":
+        for nix_sys, arch in ARCH_MAP:
+            asset = select_appimage(pkg, version, arch, assets)
+            if asset is not None:
+                selected[nix_sys] = asset
     else:
         for nix_sys, arch in ARCH_MAP:
             asset = select_tarball(pkg, version, arch, assets)
@@ -193,7 +210,10 @@ def update_package(pkg: str, entry: dict, *, force: bool = False) -> tuple[dict,
 
     if not selected:
         names = [a.get("name") for a in assets]
-        kind = "Linux .deb" if entry.get("kind") == "deb" else "Linux .tar.gz"
+        kind = {
+            "deb": "Linux .deb",
+            "appimage": "Linux .AppImage",
+        }.get(entry.get("kind"), "Linux .tar.gz")
         raise RuntimeError(f"{repo}@{tag}: no {kind} release assets found (saw {names[:10]})")
 
     needs_sums = any(

@@ -534,5 +534,23 @@
         "hash": "sha256-EANnBMLE0sWVNAmGSHV6vaNKvRDR9ZqfcQNx8j6HQmI="
       }
     }
+  },
+  "strata": {
+    "repo": "Niko1221/Strata",
+    "kind": "appimage",
+    "description": "Strata — Local AI, tuned to one model.",
+    "description_zh": "Strata — 本地 AI 客户端（上游 AppImage，仅 x86_64-linux）",
+    "description_en": "Strata — local AI client (upstream AppImage, x86_64-linux only)",
+    "homepage": "https://github.com/Niko1221/Strata",
+    "license": "mit",
+    "mainProgram": "strata-desktop",
+    "version": "0.2.47",
+    "tag": "v0.2.47",
+    "platforms": {
+      "x86_64-linux": {
+        "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.47/Strata-0.2.47-linux-x86_64.AppImage",
+        "hash": "sha256-UemT7F9QWi2uuioB1tn834TzgZFS/h4J240TsDK3khg="
+      }
+    }
   }
 }
