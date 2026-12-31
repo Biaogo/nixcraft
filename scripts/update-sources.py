@@ -211,7 +211,9 @@ def update_package(pkg: str, entry: dict, *, force: bool = False) -> tuple[dict,
             asset = select_appimage(app, version, arch, assets)
             if asset is not None:
                 selected[nix_sys] = asset
-    elif fmt == "tarball":
+    elif fmt in ("tarball", "artcraft"):
+        # `artcraft` is a prebuilt tarball that only differs in its builder
+        # (mk-artcraft-bin.nix); asset selection is shared with plain tarballs.
         for nix_sys, arch in ARCH_MAP:
             asset = select_tarball(pkg, version, arch, assets)
             if asset is not None:
@@ -225,6 +227,7 @@ def update_package(pkg: str, entry: dict, *, force: bool = False) -> tuple[dict,
             "deb": "Linux .deb",
             "appimage": "Linux .AppImage",
             "tarball": "Linux .tar.gz",
+            "artcraft": "Linux .tar.gz",
         }.get(fmt, fmt)
         raise RuntimeError(f"{repo}@{tag}: no {kind} release assets found (saw {names[:10]})")
 
