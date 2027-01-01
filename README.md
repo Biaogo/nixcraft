@@ -254,7 +254,7 @@
 <details>
 <summary><strong>solidcraft</strong> — 参数化 3D CAD（Tangency Labs，社区应用）</summary>
 
-- **版本**: 0.79.0
+- **版本**: 0.80.0
 - **平台**: `x86_64-linux`, `aarch64-linux`
 - **来源**: 预编译 `.tar.gz`
 - **许可证**: MIT / Apache-2.0
@@ -342,7 +342,7 @@
 <details>
 <summary><strong>notecraft</strong> — 笔记与画布（AlienTech，社区应用，仅 GUI）</summary>
 
-- **版本**: 0.0.46
+- **版本**: 0.0.47
 - **平台**: `x86_64-linux`, `aarch64-linux`
 - **来源**: 预编译 `.tar.gz`
 - **许可证**: MIT / Apache-2.0
@@ -380,7 +380,7 @@
 <details>
 <summary><strong>strata</strong> — 本地 AI 客户端（上游 AppImage，仅 x86_64-linux）</summary>
 
-- **版本**: 0.2.48
+- **版本**: 0.2.49
 - **平台**: `x86_64-linux`
 - **来源**: 上游 `.AppImage`
 - **许可证**: MIT

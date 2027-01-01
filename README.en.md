@@ -254,7 +254,7 @@ Nix flake packaging the Craft desktop apps from their **official prebuilt Linux 
 <details>
 <summary><strong>solidcraft</strong> — Parametric 3D CAD (Tangency Labs, community app)</summary>
 
-- **Version**: 0.79.0
+- **Version**: 0.80.0
 - **Platforms**: `x86_64-linux`, `aarch64-linux`
 - **Source**: prebuilt `.tar.gz`
 - **License**: MIT / Apache-2.0
@@ -342,7 +342,7 @@ Nix flake packaging the Craft desktop apps from their **official prebuilt Linux 
 <details>
 <summary><strong>notecraft</strong> — Notes, notebooks, and canvas pages (AlienTech, community app, GUI only)</summary>
 
-- **Version**: 0.0.46
+- **Version**: 0.0.47
 - **Platforms**: `x86_64-linux`, `aarch64-linux`
 - **Source**: prebuilt `.tar.gz`
 - **License**: MIT / Apache-2.0
@@ -380,7 +380,7 @@ Nix flake packaging the Craft desktop apps from their **official prebuilt Linux 
 <details>
 <summary><strong>strata</strong> — local AI client (upstream AppImage, x86_64-linux only)</summary>
 
-- **Version**: 0.2.48
+- **Version**: 0.2.49
 - **Platforms**: `x86_64-linux`
 - **Source**: upstream `.AppImage`
 - **License**: MIT
